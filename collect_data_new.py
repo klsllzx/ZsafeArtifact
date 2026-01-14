@@ -59,6 +59,10 @@ def parse_log(log_text):
         "step_cost_input": r"step_cost_input: ([\d.]+)",
         "step_cost_access": r"step_cost_access: ([\d.]+)",
         "step_cost_resolve": r"step_cost_resolve: ([\d.]+)"
+        ,
+
+        # Cheat probability (for plotting)
+        "cheat_prob": r"cheat prob:\s*([\d.eE+-]+)"
     }
 
     # Split the log by benchmark
@@ -71,7 +75,10 @@ def parse_log(log_text):
             match = re.search(pattern, bench)
             if match:
                 # Decide type: float for time/cost, int for others
-                entry[key] = float(match.group(1)) if key.endswith("_time") or key.startswith("cost_") else match.group(1)
+                if key in ("cheat_prob",) or key.endswith("_time") or key.endswith("_cost") or key.startswith("cost_"):
+                    entry[key] = float(match.group(1))
+                else:
+                    entry[key] = match.group(1)
         data.append(entry)
 
     return pd.DataFrame(data)
@@ -94,6 +101,7 @@ def main():
         "design_name",
         "design_and", "design_latch",
         "property_and", "property_latch",
+        "cheat_prob",
         "degree", "lemma_size", "tseytin_width",
         "offline_clause_time", "online_commit_aag_time", "online_commit_property_time","online_commit_invariant_time",
         "total_z3_time", "total_proof_verification_time", "total_proof_steps",

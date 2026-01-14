@@ -1,7 +1,6 @@
 #!/bin/bash
 
-# Script to run all Python plotting scripts with benchmark_results_party1.csv as input
-# Updated to use plot_new/ directory with scripts that accept CSV as argument
+# Run all plotting scripts in plot_new/ with a CSV input.
 # Usage: ./run_plot_scripts.sh [optional: csv_file_path]
 
 INPUT_FILE="${1:-benchmark_results_party1.csv}"
@@ -17,13 +16,11 @@ echo "================================================"
 
 # Array of all Python scripts in plot_new directory
 SCRIPTS=(
-    "plot_new/btt.py"
     "plot_new/cheat.py"
     "plot_new/online_design_commit.py"
     "plot_new/invariant_property.py"
     "plot_new/basestep_final.py"
     "plot_new/bubble_final.py"
-    "plot_new/compare.py"
 )
 
 # Track results
@@ -37,11 +34,12 @@ for script in "${SCRIPTS[@]}"; do
         echo "Running: $script"
         echo "----------------------------------------"
         python3 "$script" "$INPUT_FILE"
-        if [ $? -eq 0 ]; then
+        RET=$?
+        if [ $RET -eq 0 ]; then
             echo "✓ $script completed successfully"
             ((SUCCESS++))
         else
-            echo "✗ $script failed with exit code $?"
+            echo "✗ $script failed with exit code $RET"
             ((FAILED++))
         fi
     else
