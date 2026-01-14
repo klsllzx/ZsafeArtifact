@@ -1,0 +1,18 @@
+index:  2  clause:  -3 -1  support:    pivot:   end:  0
+index:  5  clause:  -4 -1  support:    pivot:   end:  0
+index:  9  clause:  3 4 5  support:    pivot:   end:  0
+index:  11  clause:  1 -6  support:    pivot:   end:  0
+index:  23  clause:  -11 6  support:    pivot:   end:  0
+index:  25  clause:  -5 -1  support:    pivot:   end:  0
+index:  40  clause:  -16 11  support:    pivot:   end:  0
+index:  43  clause:  17 11  support:    pivot:   end:  0
+index:  46  clause:  18 -17  support:    pivot:   end:  0
+index:  47  clause:  16 -18  support:    pivot:   end:  0
+index:  49  clause:  -1  support:  2 9 5 25  pivot:  -3 4 5 end:  0
+index:  51  clause:  -6  support:  11 49  pivot:  1 end:  0
+index:  54  clause:  -11  support:  23 51  pivot:  6 end:  0
+index:  55  clause:  17  support:  43 54  pivot:  11 end:  0
+index:  56  clause:  -16  support:  40 54  pivot:  11 end:  0
+index:  58  clause:  18  support:  46 55  pivot:  -17 end:  0
+index:  59  clause:  0  support:  58 47 56  pivot:  18 16 end:  0
+DEGREE: 3

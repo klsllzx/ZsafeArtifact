@@ -1,0 +1,35 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/analog_estimation_convergence/Alice_merged.aag
+Found Lemma: 1
+Lemma: [44]
+inductive invariant verified with 1 lemmas!
+[0, 0, 0, 1]
+41 0 1 
+SolverStatistic {
+    num_solve: 1,
+    avg_decide_var: 0.045814,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.01s,
+    num_mic: 1,
+    avg_mic_cube_len: 1.000000,
+    avg_po_cube_len: 4.000000,
+    mic_drop: success: 0, fail: 1, success rate: 0.00%,
+    num_down: 1,
+    num_down_sat: 0,
+    ctp: success: 0, fail: 1, success rate: 0.00%,
+    num_get_bad: 3,
+    overall_block_time: 63.736µs,
+    block_get_bad_time: 21.507µs,
+    block_get_predecessor_time: 34.906µs,
+    block_blocked_time: 649ns,
+    block_mic_time: 2.249µs,
+    block_push_time: 33ns,
+    overall_propagate_time: 3.193µs,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

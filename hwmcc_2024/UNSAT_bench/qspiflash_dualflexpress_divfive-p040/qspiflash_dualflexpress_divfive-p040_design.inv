@@ -1,0 +1,154 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/qspiflash_dualflexpress_divfive-p040/Alice_merged.aag
+Found Lemma: 120
+Lemma: [156, 222, 478, -892]
+Lemma: [156, -224, 478]
+Lemma: [156, -226, 479]
+Lemma: [156, -228, 480]
+Lemma: [-156, -223, 478, 892, 896]
+Lemma: [-156, 224, 478]
+Lemma: [-156, 226, 479]
+Lemma: [-156, 228, 480]
+Lemma: [157, -225, 478]
+Lemma: [157, -227, 479]
+Lemma: [157, -229, 480]
+Lemma: [157, 471, 478, -896]
+Lemma: [-157, -223, 478, 896]
+Lemma: [-157, 225, 478]
+Lemma: [-157, 227, 479]
+Lemma: [-157, 229, 480]
+Lemma: [183, -592]
+Lemma: [-183, -590, -591, 592]
+Lemma: [-216, 223, -675, 2488]
+Lemma: [-216, 386, 393, -585, 675]
+Lemma: [-216, 386, -393, 478]
+Lemma: [-216, 386, -393, 479]
+Lemma: [-216, 386, -393, 480]
+Lemma: [-216, 386, -393, 585, 675]
+Lemma: [-216, 386, -487, 585, 591, 675, 1304]
+Lemma: [-216, 386, 585, -592, 675, 1304, -3067]
+Lemma: [-216, -393, 478, 1123]
+Lemma: [-216, -393, 478, -1304]
+Lemma: [-216, -393, 479, 1123]
+Lemma: [-216, -393, 479, -1304]
+Lemma: [-216, -393, 480, 1123]
+Lemma: [-216, -393, 480, -1304]
+Lemma: [-216, 410, -592, -3067]
+Lemma: [-216, 410, 1564]
+Lemma: [-216, 410, 2488]
+Lemma: [-216, 410, 3237]
+Lemma: [-218, 223]
+Lemma: [-218, 386, 393, -487, 675]
+Lemma: [-218, 386, 393, -585, 675]
+Lemma: [-218, 386, 675, 1588]
+Lemma: [-218, 393, 487, -585, 675]
+Lemma: [-218, 393, -487, 2488]
+Lemma: [-218, 393, -585, -592, 675]
+Lemma: [-218, 393, -585, 675, -2153]
+Lemma: [-218, -393, 480]
+Lemma: [-218, -393, 585, 675]
+Lemma: [-218, 477]
+Lemma: [-218, 478]
+Lemma: [-218, 479]
+Lemma: [-218, -592, 675, 1183]
+Lemma: [219, 478]
+Lemma: [219, -534]
+Lemma: [219, -592]
+Lemma: [219, -675]
+Lemma: [219, -2153]
+Lemma: [-220, 223]
+Lemma: [-220, 3310]
+Lemma: [222, 480]
+Lemma: [-223, 896, -3067]
+Lemma: [-275, 478]
+Lemma: [-275, 479]
+Lemma: [-275, 480]
+Lemma: [-308, -393, 585, -2153]
+Lemma: [-308, 477]
+Lemma: [-308, 478]
+Lemma: [-308, 479]
+Lemma: [-308, 480]
+Lemma: [393, 410, -487, 675]
+Lemma: [393, 410, 592, 675]
+Lemma: [410, 478]
+Lemma: [410, 675, 1588]
+Lemma: [471, 591]
+Lemma: [471, 592]
+Lemma: [471, -3067]
+Lemma: [477, -482, 2483]
+Lemma: [477, -675]
+Lemma: [477, 1588]
+Lemma: [477, 2153]
+Lemma: [477, -3067, -3237]
+Lemma: [478, -487]
+Lemma: [478, -585]
+Lemma: [478, 591, 3310]
+Lemma: [478, -675]
+Lemma: [478, -1344]
+Lemma: [478, 1564]
+Lemma: [478, 1588]
+Lemma: [478, 1833]
+Lemma: [478, 2153]
+Lemma: [478, -3067, -3237]
+Lemma: [479, 483]
+Lemma: [479, 487]
+Lemma: [479, -585]
+Lemma: [479, 1183]
+Lemma: [479, -1344]
+Lemma: [479, 1564]
+Lemma: [479, 1588]
+Lemma: [479, 2153]
+Lemma: [479, 3067, 3310]
+Lemma: [480, 483]
+Lemma: [480, -487]
+Lemma: [480, -585]
+Lemma: [480, 592, 892]
+Lemma: [480, 1183]
+Lemma: [480, -1344]
+Lemma: [480, 1564]
+Lemma: [480, 2153]
+Lemma: [-482, 675, 2483, 3067]
+Lemma: [-487, -675, 2488]
+Lemma: [-487, -675, 3237]
+Lemma: [591, 2488]
+Lemma: [592, 2488]
+Lemma: [-592, 896, -3067, -3237]
+Lemma: [675, 1564, 2483]
+Lemma: [-675, -1588]
+Lemma: [-675, 2483, 3237]
+Lemma: [896, 1835]
+Lemma: [1564, -3067]
+Lemma: [2488, -3067]
+Lemma: [3278]
+Lemma: [3302]
+inductive invariant verified with 120 lemmas!
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 245, 119]
+165 2 14 11 10 9 11 8 14 3 2 1 1 1 1 1 1 2 1 2 0 120 
+SolverStatistic {
+    num_solve: 5409,
+    avg_decide_var: 0.304540,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.15s,
+    num_mic: 432,
+    avg_mic_cube_len: 4.027778,
+    avg_po_cube_len: 32.782680,
+    mic_drop: success: 270, fail: 1420, success rate: 15.98%,
+    num_down: 1690,
+    num_down_sat: 2084,
+    ctp: success: 0, fail: 1013, success rate: 0.00%,
+    num_get_bad: 31,
+    overall_block_time: 110.491636ms,
+    block_get_bad_time: 301.961µs,
+    block_get_predecessor_time: 39.444734ms,
+    block_blocked_time: 17.075678ms,
+    block_mic_time: 39.661706ms,
+    block_push_time: 6.702608ms,
+    overall_propagate_time: 21.355565ms,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

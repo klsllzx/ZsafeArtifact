@@ -1,0 +1,66 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/cal41/Alice_merged.aag
+Found Lemma: 32
+Lemma: [183, 224, 226, -227]
+Lemma: [-183, 224, 226, 227]
+Lemma: [184, 224, 226, -228]
+Lemma: [-184, 224, 226, 228]
+Lemma: [185, 224, 226, -229]
+Lemma: [-185, 224, 226, 229]
+Lemma: [186, 224, 226, -230]
+Lemma: [-186, 224, 226, 230]
+Lemma: [195, 224, 226, -239]
+Lemma: [-195, 224, 226, 239]
+Lemma: [196, 224, 226, -240]
+Lemma: [-196, 224, 226, 240]
+Lemma: [197, 224, 226, -241]
+Lemma: [-197, 224, 226, 241]
+Lemma: [198, 224, 226, -242]
+Lemma: [-198, 224, 226, 242]
+Lemma: [199, 224, 226, -243]
+Lemma: [-199, 224, 226, 243]
+Lemma: [200, 224, 226, -244]
+Lemma: [-200, 224, 226, 244]
+Lemma: [201, 224, 226, -245]
+Lemma: [-201, 224, 226, 245]
+Lemma: [202, 224, 226, -246]
+Lemma: [-202, 224, 226, 246]
+Lemma: [211, 224, 226, -255]
+Lemma: [-211, 224, 226, 255]
+Lemma: [212, 224, 226, -256]
+Lemma: [-212, 224, 226, 256]
+Lemma: [213, 224, 226, -257]
+Lemma: [-213, 224, 226, 257]
+Lemma: [214, 224, 226, -258]
+Lemma: [-214, 224, 226, 258]
+inductive invariant verified with 32 lemmas!
+[0, 0, 0, 0, 32]
+47 1 0 32 
+SolverStatistic {
+    num_solve: 307,
+    avg_decide_var: 0.210181,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.01s,
+    num_mic: 33,
+    avg_mic_cube_len: 5.454545,
+    avg_po_cube_len: 12.959184,
+    mic_drop: success: 46, fail: 129, success rate: 26.29%,
+    num_down: 175,
+    num_down_sat: 174,
+    ctp: success: 0, fail: 32, success rate: 0.00%,
+    num_get_bad: 35,
+    overall_block_time: 6.623545ms,
+    block_get_bad_time: 2.48147ms,
+    block_get_predecessor_time: 2.086375ms,
+    block_blocked_time: 718.725µs,
+    block_mic_time: 1.984788ms,
+    block_push_time: 755ns,
+    overall_propagate_time: 734.514µs,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

@@ -1,0 +1,35 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/dspfilters_fastfir_second-p24/Alice_merged.aag
+Found Lemma: 1
+Lemma: [11788]
+inductive invariant verified with 1 lemmas!
+[0, 0, 0, 10, 1]
+1105 10 0 1 
+SolverStatistic {
+    num_solve: 25,
+    avg_decide_var: 0.255194,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.07s,
+    num_mic: 11,
+    avg_mic_cube_len: 1.000000,
+    avg_po_cube_len: 103.697674,
+    mic_drop: success: 0, fail: 11, success rate: 0.00%,
+    num_down: 11,
+    num_down_sat: 0,
+    ctp: success: 0, fail: 2, success rate: 0.00%,
+    num_get_bad: 14,
+    overall_block_time: 19.260418ms,
+    block_get_bad_time: 4.369593ms,
+    block_get_predecessor_time: 14.751749ms,
+    block_blocked_time: 19.115µs,
+    block_mic_time: 4.421µs,
+    block_push_time: 250ns,
+    overall_propagate_time: 2.505748ms,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

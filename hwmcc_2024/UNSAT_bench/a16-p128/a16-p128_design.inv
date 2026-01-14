@@ -1,0 +1,121 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/a16-p128/Alice_merged.aag
+Found Lemma: 87
+Lemma: [1077, 1748]
+Lemma: [1158, 1748]
+Lemma: [1159, 1748]
+Lemma: [1162, 1748]
+Lemma: [1165, 1748]
+Lemma: [1166, 1748]
+Lemma: [1167, 1748]
+Lemma: [1174, 1748]
+Lemma: [1175, 1748]
+Lemma: [1176, 1748]
+Lemma: [1177, 1748]
+Lemma: [1179, 1748]
+Lemma: [1181, 1748]
+Lemma: [1183, 1748]
+Lemma: [1185, 1748]
+Lemma: [1186, 1748]
+Lemma: [1187, 1748]
+Lemma: [1219, 1748]
+Lemma: [1222, -1223]
+Lemma: [1222, 1748]
+Lemma: [1223, 1748]
+Lemma: [-1223, -6673]
+Lemma: [1381]
+Lemma: [1519]
+Lemma: [1525]
+Lemma: [1531, 1748]
+Lemma: [1532]
+Lemma: [1549]
+Lemma: [1553, 1748]
+Lemma: [1553, -2182]
+Lemma: [1569]
+Lemma: [1570]
+Lemma: [1618]
+Lemma: [1623]
+Lemma: [1624, 1748]
+Lemma: [1624, 1786]
+Lemma: [1629]
+Lemma: [1685]
+Lemma: [1687, 1748]
+Lemma: [1698, 1748]
+Lemma: [1707, 1748]
+Lemma: [1713]
+Lemma: [1717]
+Lemma: [1719]
+Lemma: [1721]
+Lemma: [1725]
+Lemma: [1731]
+Lemma: [1745]
+Lemma: [1748, 1786]
+Lemma: [1748, -2159]
+Lemma: [1748, 2182]
+Lemma: [1748, 4318]
+Lemma: [1748, -4716]
+Lemma: [1748, -4844]
+Lemma: [1748, -10362]
+Lemma: [1748, 11928]
+Lemma: [1768]
+Lemma: [1778]
+Lemma: [1779]
+Lemma: [1783]
+Lemma: [1784]
+Lemma: [1798]
+Lemma: [1845]
+Lemma: [1853]
+Lemma: [1856]
+Lemma: [2044]
+Lemma: [2048]
+Lemma: [2054]
+Lemma: [2060]
+Lemma: [2123]
+Lemma: [2126]
+Lemma: [2181]
+Lemma: [-2186]
+Lemma: [-2192, -2193, 2215]
+Lemma: [2193]
+Lemma: [-2197]
+Lemma: [2203]
+Lemma: [2204]
+Lemma: [2215]
+Lemma: [-2215, 2409]
+Lemma: [2468]
+Lemma: [4318, -4321]
+Lemma: [-4318, 4321]
+Lemma: [-4716, -13503]
+Lemma: [-4831]
+Lemma: [-4844, -13503]
+Lemma: [13500]
+inductive invariant verified with 87 lemmas!
+[0, 0, 0, 0, 0, 48]
+437 10 0 62 25 0 
+SolverStatistic {
+    num_solve: 714,
+    avg_decide_var: 0.197820,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.05s,
+    num_mic: 111,
+    avg_mic_cube_len: 2.252252,
+    avg_po_cube_len: 91.200669,
+    mic_drop: success: 63, fail: 166, success rate: 27.51%,
+    num_down: 229,
+    num_down_sat: 160,
+    ctp: success: 0, fail: 132, success rate: 0.00%,
+    num_get_bad: 33,
+    overall_block_time: 22.184212ms,
+    block_get_bad_time: 102.96µs,
+    block_get_predecessor_time: 10.083614ms,
+    block_blocked_time: 4.5483ms,
+    block_mic_time: 10.91839ms,
+    block_push_time: 226.422µs,
+    overall_propagate_time: 3.861415ms,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

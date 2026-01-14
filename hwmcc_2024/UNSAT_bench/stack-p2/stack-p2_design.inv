@@ -1,0 +1,36 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/stack-p2/Alice_merged.aag
+Found Lemma: 2
+Lemma: [5404]
+Lemma: [-40810]
+inductive invariant verified with 2 lemmas!
+[0, 0, 0, 2]
+12 0 2 
+SolverStatistic {
+    num_solve: 9,
+    avg_decide_var: 0.492476,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.00s,
+    num_mic: 3,
+    avg_mic_cube_len: 1.000000,
+    avg_po_cube_len: 1.666667,
+    mic_drop: success: 0, fail: 3, success rate: 0.00%,
+    num_down: 3,
+    num_down_sat: 0,
+    ctp: success: 0, fail: 0, success rate: NaN%,
+    num_get_bad: 3,
+    overall_block_time: 157.655µs,
+    block_get_bad_time: 3.797µs,
+    block_get_predecessor_time: 13.59µs,
+    block_blocked_time: 12.373µs,
+    block_mic_time: 1.322µs,
+    block_push_time: 119.554µs,
+    overall_propagate_time: 5.285µs,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

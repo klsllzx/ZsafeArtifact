@@ -1,0 +1,49 @@
+aag 366 0 3 0 20 1 0
+142 326 0
+146 370 0
+150 436 0
+733
+212 137 134
+312 215 143
+314 312 213
+322 321 317
+324 323 212
+326 325 315
+358 356 277
+368 367 276
+370 369 359
+404 163 160
+422 421 151
+424 422 405
+432 431 427
+434 433 404
+436 435 425
+724 150 142
+726 146 142
+728 150 146
+730 729 727
+732 730 725
+clk
+controllerC.state[1]
+controllerC.state[0]
+controllerB.state[1]
+controllerB.state[0]
+controllerC.ack
+clientA.req
+controllerB.ack
+controllerA.pass_token
+controllerA.ack
+clientB.state[1]
+clientB.state[0]
+controllerB.pass_token
+clientC.req
+controllerA.state[1]
+controllerA.state[0]
+controllerC.pass_token
+arbiter.state[1]
+arbiter.state[0]
+clientA.state[1]
+clientA.state[0]
+clientB.req
+clientC.state[1]
+clientC.state[0]

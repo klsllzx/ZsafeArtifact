@@ -1,0 +1,447 @@
+index:  2  clause:  -53 -2  support:    pivot:   end:  0
+index:  5  clause:  -54 -2  support:    pivot:   end:  0
+index:  7  clause:  -55 54  support:    pivot:   end:  0
+index:  12  clause:  56 53 55  support:    pivot:   end:  0
+index:  15  clause:  57 -44 -41  support:    pivot:   end:  0
+index:  25  clause:  57 -61  support:    pivot:   end:  0
+index:  29  clause:  -62 4  support:    pivot:   end:  0
+index:  33  clause:  61 62 63  support:    pivot:   end:  0
+index:  34  clause:  -64 57  support:    pivot:   end:  0
+index:  38  clause:  5 -65  support:    pivot:   end:  0
+index:  42  clause:  64 65 66  support:    pivot:   end:  0
+index:  43  clause:  57 -67  support:    pivot:   end:  0
+index:  47  clause:  -68 6  support:    pivot:   end:  0
+index:  51  clause:  67 68 69  support:    pivot:   end:  0
+index:  52  clause:  57 -70  support:    pivot:   end:  0
+index:  56  clause:  -71 7  support:    pivot:   end:  0
+index:  60  clause:  72 70 71  support:    pivot:   end:  0
+index:  61  clause:  57 -73  support:    pivot:   end:  0
+index:  65  clause:  8 -74  support:    pivot:   end:  0
+index:  69  clause:  73 74 75  support:    pivot:   end:  0
+index:  111  clause:  -8 90 50  support:    pivot:   end:  0
+index:  112  clause:  -91 -90  support:    pivot:   end:  0
+index:  115  clause:  49 -92  support:    pivot:   end:  0
+index:  116  clause:  -7 -92  support:    pivot:   end:  0
+index:  120  clause:  91 92 93  support:    pivot:   end:  0
+index:  123  clause:  -7 94 49  support:    pivot:   end:  0
+index:  124  clause:  -95 -94  support:    pivot:   end:  0
+index:  125  clause:  -95 -93  support:    pivot:   end:  0
+index:  127  clause:  48 -96  support:    pivot:   end:  0
+index:  132  clause:  96 97 95  support:    pivot:   end:  0
+index:  135  clause:  48 98 -6  support:    pivot:   end:  0
+index:  137  clause:  -99 -97  support:    pivot:   end:  0
+index:  147  clause:  -5 102 47  support:    pivot:   end:  0
+index:  148  clause:  -103 -102  support:    pivot:   end:  0
+index:  151  clause:  -104 46  support:    pivot:   end:  0
+index:  156  clause:  104 105 103  support:    pivot:   end:  0
+index:  159  clause:  106 -4 46  support:    pivot:   end:  0
+index:  160  clause:  -116 -44  support:    pivot:   end:  0
+index:  161  clause:  -116 -20  support:    pivot:   end:  0
+index:  251  clause:  40 -146  support:    pivot:   end:  0
+index:  252  clause:  -40 146 -145  support:    pivot:   end:  0
+index:  254  clause:  -147 37  support:    pivot:   end:  0
+index:  255  clause:  147 -37 111  support:    pivot:   end:  0
+index:  344  clause:  -177 39  support:    pivot:   end:  0
+index:  345  clause:  -176 177 -39  support:    pivot:   end:  0
+index:  346  clause:  -178 -177  support:    pivot:   end:  0
+index:  347  clause:  -20 -178  support:    pivot:   end:  0
+index:  348  clause:  177 178 20  support:    pivot:   end:  0
+index:  349  clause:  178 -179  support:    pivot:   end:  0
+index:  350  clause:  -179 -147  support:    pivot:   end:  0
+index:  351  clause:  147 179 -178  support:    pivot:   end:  0
+index:  352  clause:  179 -180  support:    pivot:   end:  0
+index:  353  clause:  -180 -146  support:    pivot:   end:  0
+index:  354  clause:  146 180 -179  support:    pivot:   end:  0
+index:  355  clause:  -181 180  support:    pivot:   end:  0
+index:  360  clause:  116 181 182  support:    pivot:   end:  0
+index:  441  clause:  -38 212 44  support:    pivot:   end:  0
+index:  442  clause:  -213 -44  support:    pivot:   end:  0
+index:  443  clause:  -39 -213  support:    pivot:   end:  0
+index:  445  clause:  -214 44  support:    pivot:   end:  0
+index:  446  clause:  -38 -214  support:    pivot:   end:  0
+index:  450  clause:  213 214 215  support:    pivot:   end:  0
+index:  451  clause:  -216 -44  support:    pivot:   end:  0
+index:  452  clause:  -40 -216  support:    pivot:   end:  0
+index:  454  clause:  44 -217  support:    pivot:   end:  0
+index:  455  clause:  -43 -217  support:    pivot:   end:  0
+index:  459  clause:  216 217 218  support:    pivot:   end:  0
+index:  461  clause:  -219 -41  support:    pivot:   end:  0
+index:  467  clause:  -221 44  support:    pivot:   end:  0
+index:  471  clause:  219 221 222  support:    pivot:   end:  0
+index:  474  clause:  42 44 223  support:    pivot:   end:  0
+index:  475  clause:  -224 42  support:    pivot:   end:  0
+index:  477  clause:  224 2 -42  support:    pivot:   end:  0
+index:  480  clause:  41 43 225  support:    pivot:   end:  0
+index:  482  clause:  -224 -226  support:    pivot:   end:  0
+index:  483  clause:  224 226 -225  support:    pivot:   end:  0
+index:  486  clause:  227 -44 -226  support:    pivot:   end:  0
+index:  487  clause:  -228 -227  support:    pivot:   end:  0
+index:  488  clause:  -223 -228  support:    pivot:   end:  0
+index:  490  clause:  -229 -44  support:    pivot:   end:  0
+index:  491  clause:  -229 -43  support:    pivot:   end:  0
+index:  495  clause:  176 -39 230  support:    pivot:   end:  0
+index:  496  clause:  -231 -230  support:    pivot:   end:  0
+index:  497  clause:  -231 44  support:    pivot:   end:  0
+index:  501  clause:  232 229 231  support:    pivot:   end:  0
+index:  504  clause:  233 38 39  support:    pivot:   end:  0
+index:  507  clause:  234 43 -233  support:    pivot:   end:  0
+index:  510  clause:  235 37 -234  support:    pivot:   end:  0
+index:  513  clause:  19 236 -235  support:    pivot:   end:  0
+index:  516  clause:  -236 20 237  support:    pivot:   end:  0
+index:  519  clause:  -237 -42 238  support:    pivot:   end:  0
+index:  655  clause:  -44 -82  support:    pivot:   end:  0
+index:  659  clause:  -107 -105  support:    pivot:   end:  0
+index:  666  clause:  107 108 109  support:    pivot:   end:  0
+index:  674  clause:  -112 37  support:    pivot:   end:  0
+index:  675  clause:  112 -111 -37  support:    pivot:   end:  0
+index:  676  clause:  -112 -113  support:    pivot:   end:  0
+index:  678  clause:  112 113 19  support:    pivot:   end:  0
+index:  679  clause:  113 -114  support:    pivot:   end:  0
+index:  684  clause:  82 115 114  support:    pivot:   end:  0
+index:  686  clause:  -208 -37  support:    pivot:   end:  0
+index:  689  clause:  44 -210  support:    pivot:   end:  0
+index:  693  clause:  208 210 211  support:    pivot:   end:  0
+index:  696  clause:  40 -238 239  support:    pivot:   end:  0
+index:  699  clause:  240 41 -239  support:    pivot:   end:  0
+index:  719  clause:  -29 -292  support:    pivot:   end:  0
+index:  720  clause:  -30 -292  support:    pivot:   end:  0
+index:  721  clause:  -31 -292  support:    pivot:   end:  0
+index:  722  clause:  -32 -292  support:    pivot:   end:  0
+index:  723  clause:  -292 -33  support:    pivot:   end:  0
+index:  724  clause:  -292 -34  support:    pivot:   end:  0
+index:  725  clause:  -292 -35  support:    pivot:   end:  0
+index:  727  clause:  -292 -36  support:    pivot:   end:  0
+index:  728  clause:  -45 -292  support:    pivot:   end:  0
+index:  729  clause:  -46 -292  support:    pivot:   end:  0
+index:  730  clause:  -47 -292  support:    pivot:   end:  0
+index:  731  clause:  -48 -292  support:    pivot:   end:  0
+index:  732  clause:  -292 -51  support:    pivot:   end:  0
+index:  733  clause:  -56 -292  support:    pivot:   end:  0
+index:  734  clause:  -292 -57  support:    pivot:   end:  0
+index:  735  clause:  -292 78  support:    pivot:   end:  0
+index:  736  clause:  81 -292  support:    pivot:   end:  0
+index:  739  clause:  -292 -98  support:    pivot:   end:  0
+index:  740  clause:  99 -292  support:    pivot:   end:  0
+index:  741  clause:  -292 -106  support:    pivot:   end:  0
+index:  742  clause:  -292 -108  support:    pivot:   end:  0
+index:  743  clause:  -109 -292  support:    pivot:   end:  0
+index:  744  clause:  -292 -115  support:    pivot:   end:  0
+index:  746  clause:  145 -292  support:    pivot:   end:  0
+index:  747  clause:  -292 -211  support:    pivot:   end:  0
+index:  748  clause:  -222 -292  support:    pivot:   end:  0
+index:  749  clause:  -240 -292  support:    pivot:   end:  0
+index:  752  clause:  292  support:    pivot:   end:  0
+index:  753  clause:  -19  support:    pivot:   end:  0
+index:  754  clause:  56 -294  support:    pivot:   end:  0
+index:  756  clause:  -296 -63  support:    pivot:   end:  0
+index:  758  clause:  -66 -297  support:    pivot:   end:  0
+index:  760  clause:  -69 -298  support:    pivot:   end:  0
+index:  762  clause:  -72 -299  support:    pivot:   end:  0
+index:  764  clause:  -300 -75  support:    pivot:   end:  0
+index:  766  clause:  -78 -301  support:    pivot:   end:  0
+index:  768  clause:  -302 -81  support:    pivot:   end:  0
+index:  787  clause:  312 -182  support:    pivot:   end:  0
+index:  804  clause:  29 -321  support:    pivot:   end:  0
+index:  806  clause:  -322 30  support:    pivot:   end:  0
+index:  808  clause:  -323 31  support:    pivot:   end:  0
+index:  810  clause:  32 -324  support:    pivot:   end:  0
+index:  812  clause:  33 -325  support:    pivot:   end:  0
+index:  814  clause:  -326 34  support:    pivot:   end:  0
+index:  816  clause:  -327 35  support:    pivot:   end:  0
+index:  818  clause:  -328 36  support:    pivot:   end:  0
+index:  821  clause:  330 -212  support:    pivot:   end:  0
+index:  823  clause:  -215 331  support:    pivot:   end:  0
+index:  825  clause:  332 -218  support:    pivot:   end:  0
+index:  826  clause:  -334 228  support:    pivot:   end:  0
+index:  829  clause:  -232 335  support:    pivot:   end:  0
+index:  830  clause:  -338 46  support:    pivot:   end:  0
+index:  832  clause:  -339 47  support:    pivot:   end:  0
+index:  834  clause:  48 -340  support:    pivot:   end:  0
+index:  837  clause:  341 -49  support:    pivot:   end:  0
+index:  839  clause:  342 -50  support:    pivot:   end:  0
+index:  840  clause:  -343 51  support:    pivot:   end:  0
+index:  846  clause:  -311 115  support:    pivot:   end:  0
+index:  848  clause:  211 -329  support:    pivot:   end:  0
+index:  850  clause:  -333 222  support:    pivot:   end:  0
+index:  854  clause:  45 -337  support:    pivot:   end:  0
+index:  858  clause:  336 345 294  support:    pivot:   end:  0
+index:  861  clause:  346 333 294  support:    pivot:   end:  0
+index:  864  clause:  -336 347 -346  support:    pivot:   end:  0
+index:  865  clause:  -348 -347  support:    pivot:   end:  0
+index:  866  clause:  -348 -345  support:    pivot:   end:  0
+index:  869  clause:  -349 333  support:    pivot:   end:  0
+index:  926  clause:  -368 327  support:    pivot:   end:  0
+index:  929  clause:  301 -369  support:    pivot:   end:  0
+index:  933  clause:  368 369 370  support:    pivot:   end:  0
+index:  935  clause:  328 -371  support:    pivot:   end:  0
+index:  938  clause:  -372 302  support:    pivot:   end:  0
+index:  942  clause:  371 372 373  support:    pivot:   end:  0
+index:  944  clause:  -375 302  support:    pivot:   end:  0
+index:  950  clause:  -377 375  support:    pivot:   end:  0
+index:  953  clause:  301 -378  support:    pivot:   end:  0
+index:  957  clause:  377 378 379  support:    pivot:   end:  0
+index:  962  clause:  -381 -379  support:    pivot:   end:  0
+index:  964  clause:  -342 -382  support:    pivot:   end:  0
+index:  965  clause:  -382 300  support:    pivot:   end:  0
+index:  969  clause:  381 382 383  support:    pivot:   end:  0
+index:  972  clause:  384 299 -341  support:    pivot:   end:  0
+index:  973  clause:  -384 -385  support:    pivot:   end:  0
+index:  974  clause:  -383 -385  support:    pivot:   end:  0
+index:  976  clause:  -341 -386  support:    pivot:   end:  0
+index:  977  clause:  299 -386  support:    pivot:   end:  0
+index:  981  clause:  385 386 387  support:    pivot:   end:  0
+index:  986  clause:  -389 -387  support:    pivot:   end:  0
+index:  989  clause:  298 -390  support:    pivot:   end:  0
+index:  993  clause:  389 390 391  support:    pivot:   end:  0
+index:  998  clause:  -391 -393  support:    pivot:   end:  0
+index:  1001  clause:  297 -394  support:    pivot:   end:  0
+index:  1005  clause:  393 394 395  support:    pivot:   end:  0
+index:  1010  clause:  -397 -395  support:    pivot:   end:  0
+index:  1013  clause:  296 -398  support:    pivot:   end:  0
+index:  1018  clause:  328 -409  support:    pivot:   end:  0
+index:  1025  clause:  409 -411  support:    pivot:   end:  0
+index:  1027  clause:  -412 327  support:    pivot:   end:  0
+index:  1032  clause:  411 412 413  support:    pivot:   end:  0
+index:  1037  clause:  -415 -413  support:    pivot:   end:  0
+index:  1039  clause:  -416 326  support:    pivot:   end:  0
+index:  1044  clause:  416 417 415  support:    pivot:   end:  0
+index:  1049  clause:  -419 -417  support:    pivot:   end:  0
+index:  1051  clause:  -420 325  support:    pivot:   end:  0
+index:  1056  clause:  419 420 421  support:    pivot:   end:  0
+index:  1061  clause:  -423 -421  support:    pivot:   end:  0
+index:  1063  clause:  -424 324  support:    pivot:   end:  0
+index:  1068  clause:  424 425 423  support:    pivot:   end:  0
+index:  1073  clause:  -427 -425  support:    pivot:   end:  0
+index:  1075  clause:  323 -428  support:    pivot:   end:  0
+index:  1080  clause:  427 428 429  support:    pivot:   end:  0
+index:  1085  clause:  -431 -429  support:    pivot:   end:  0
+index:  1087  clause:  -432 322  support:    pivot:   end:  0
+index:  1092  clause:  432 433 431  support:    pivot:   end:  0
+index:  1097  clause:  -435 -433  support:    pivot:   end:  0
+index:  1099  clause:  321 -436  support:    pivot:   end:  0
+index:  1104  clause:  435 436 437  support:    pivot:   end:  0
+index:  1292  clause:  -501 294  support:    pivot:   end:  0
+index:  1317  clause:  336 333 511  support:    pivot:   end:  0
+index:  1318  clause:  -512 -437  support:    pivot:   end:  0
+index:  1323  clause:  512 513 -336  support:    pivot:   end:  0
+index:  1324  clause:  -514 -513  support:    pivot:   end:  0
+index:  1325  clause:  -511 -514  support:    pivot:   end:  0
+index:  1357  clause:  -525 -331  support:    pivot:   end:  0
+index:  1358  clause:  -525 -330  support:    pivot:   end:  0
+index:  1360  clause:  -526 525  support:    pivot:   end:  0
+index:  1361  clause:  -335 -526  support:    pivot:   end:  0
+index:  1363  clause:  -527 526  support:    pivot:   end:  0
+index:  1366  clause:  -528 527  support:    pivot:   end:  0
+index:  1369  clause:  528 -529  support:    pivot:   end:  0
+index:  1370  clause:  -312 -529  support:    pivot:   end:  0
+index:  1372  clause:  529 -530  support:    pivot:   end:  0
+index:  1373  clause:  334 -530  support:    pivot:   end:  0
+index:  1512  clause:  336 374 311  support:    pivot:   end:  0
+index:  1515  clause:  397 398 399  support:    pivot:   end:  0
+index:  1516  clause:  -400 337  support:    pivot:   end:  0
+index:  1520  clause:  -399 -401  support:    pivot:   end:  0
+index:  1529  clause:  329 -404  support:    pivot:   end:  0
+index:  1533  clause:  404 405 311  support:    pivot:   end:  0
+index:  1536  clause:  -336 -405 406  support:    pivot:   end:  0
+index:  1537  clause:  -407 -406  support:    pivot:   end:  0
+index:  1538  clause:  -407 -374  support:    pivot:   end:  0
+index:  1542  clause:  336 329 500  support:    pivot:   end:  0
+index:  1545  clause:  -336 501 502  support:    pivot:   end:  0
+index:  1546  clause:  -503 -502  support:    pivot:   end:  0
+index:  1547  clause:  -503 -500  support:    pivot:   end:  0
+index:  1549  clause:  530 -531  support:    pivot:   end:  0
+index:  1550  clause:  -332 -531  support:    pivot:   end:  0
+index:  1552  clause:  531 -532  support:    pivot:   end:  0
+index:  1556  clause:  -533 333  support:    pivot:   end:  0
+index:  1568  clause:  514 582  support:    pivot:   end:  0
+index:  1570  clause:  -373 583  support:    pivot:   end:  0
+index:  1606  clause:  514 -379 390 -373 -370 398 400 401 532 533 407 311 -583 -582 321 322 323 324 325 326 327 328 584 -437 337 338 339 340 343 348 349 -413 503 -391  support:    pivot:   end:  0
+index:  1607  clause:  -584 311  support:    pivot:   end:  0
+index:  1609  clause:  -240  support:  752 749  pivot:  292 end:  0
+index:  1610  clause:  -222  support:  752 748  pivot:  292 end:  0
+index:  1611  clause:  -211  support:  752 747  pivot:  292 end:  0
+index:  1612  clause:  145  support:  752 746  pivot:  292 end:  0
+index:  1614  clause:  -115  support:  752 744  pivot:  292 end:  0
+index:  1615  clause:  -109  support:  752 743  pivot:  292 end:  0
+index:  1616  clause:  -108  support:  752 742  pivot:  292 end:  0
+index:  1617  clause:  -106  support:  752 741  pivot:  292 end:  0
+index:  1618  clause:  99  support:  752 740  pivot:  292 end:  0
+index:  1619  clause:  -98  support:  752 739  pivot:  292 end:  0
+index:  1622  clause:  81  support:  752 736  pivot:  292 end:  0
+index:  1623  clause:  78  support:  752 735  pivot:  292 end:  0
+index:  1624  clause:  -57  support:  752 734  pivot:  292 end:  0
+index:  1625  clause:  -56  support:  752 733  pivot:  292 end:  0
+index:  1626  clause:  -51  support:  752 732  pivot:  292 end:  0
+index:  1627  clause:  -48  support:  752 731  pivot:  292 end:  0
+index:  1628  clause:  -47  support:  752 730  pivot:  292 end:  0
+index:  1629  clause:  -46  support:  752 729  pivot:  292 end:  0
+index:  1630  clause:  -45  support:  752 728  pivot:  292 end:  0
+index:  1631  clause:  -36  support:  752 727  pivot:  292 end:  0
+index:  1633  clause:  -35  support:  752 725  pivot:  292 end:  0
+index:  1634  clause:  -34  support:  752 724  pivot:  292 end:  0
+index:  1635  clause:  -33  support:  752 723  pivot:  292 end:  0
+index:  1636  clause:  -32  support:  752 722  pivot:  292 end:  0
+index:  1637  clause:  -31  support:  752 721  pivot:  292 end:  0
+index:  1638  clause:  -30  support:  752 720  pivot:  292 end:  0
+index:  1639  clause:  -29  support:  752 719  pivot:  292 end:  0
+index:  1641  clause:  -333  support:  850 1610  pivot:  222 end:  0
+index:  1642  clause:  -329  support:  848 1611  pivot:  211 end:  0
+index:  1649  clause:  -311  support:  846 1614  pivot:  115 end:  0
+index:  1651  clause:  -97  support:  137 1618  pivot:  -99 end:  0
+index:  1655  clause:  -302  support:  768 1622  pivot:  -81 end:  0
+index:  1658  clause:  -301  support:  766 1623  pivot:  -78 end:  0
+index:  1661  clause:  -73  support:  61 1624  pivot:  57 end:  0
+index:  1662  clause:  -70  support:  52 1624  pivot:  57 end:  0
+index:  1663  clause:  -67  support:  43 1624  pivot:  57 end:  0
+index:  1664  clause:  -64  support:  34 1624  pivot:  57 end:  0
+index:  1665  clause:  -61  support:  25 1624  pivot:  57 end:  0
+index:  1667  clause:  -294  support:  754 1625  pivot:  56 end:  0
+index:  1668  clause:  -343  support:  840 1626  pivot:  51 end:  0
+index:  1671  clause:  -340  support:  834 1627  pivot:  48 end:  0
+index:  1673  clause:  -96  support:  127 1627  pivot:  48 end:  0
+index:  1674  clause:  -339  support:  832 1628  pivot:  47 end:  0
+index:  1677  clause:  -338  support:  830 1629  pivot:  46 end:  0
+index:  1679  clause:  -104  support:  151 1629  pivot:  46 end:  0
+index:  1680  clause:  -337  support:  854 1630  pivot:  45 end:  0
+index:  1682  clause:  -328  support:  818 1631  pivot:  36 end:  0
+index:  1684  clause:  -327  support:  816 1633  pivot:  35 end:  0
+index:  1685  clause:  -326  support:  814 1634  pivot:  34 end:  0
+index:  1687  clause:  -325  support:  812 1635  pivot:  33 end:  0
+index:  1689  clause:  -324  support:  810 1636  pivot:  32 end:  0
+index:  1691  clause:  -323  support:  808 1637  pivot:  31 end:  0
+index:  1693  clause:  -322  support:  806 1638  pivot:  30 end:  0
+index:  1695  clause:  -321  support:  804 1639  pivot:  29 end:  0
+index:  1697  clause:  -533  support:  1556 1641  pivot:  333 end:  0
+index:  1698  clause:  -349  support:  869 1641  pivot:  333 end:  0
+index:  1699  clause:  -404  support:  1529 1642  pivot:  329 end:  0
+index:  1702  clause:  -584  support:  1607 1649  pivot:  311 end:  0
+index:  1704  clause:  -375  support:  944 1655  pivot:  302 end:  0
+index:  1705  clause:  -372  support:  938 1655  pivot:  302 end:  0
+index:  1706  clause:  -378  support:  953 1658  pivot:  301 end:  0
+index:  1707  clause:  -369  support:  929 1658  pivot:  301 end:  0
+index:  1708  clause:  -501  support:  1292 1667  pivot:  294 end:  0
+index:  1717  clause:  -400  support:  1516 1680  pivot:  337 end:  0
+index:  1719  clause:  -409  support:  1018 1682  pivot:  328 end:  0
+index:  1720  clause:  -371  support:  935 1682  pivot:  328 end:  0
+index:  1721  clause:  -412  support:  1027 1684  pivot:  327 end:  0
+index:  1722  clause:  -368  support:  926 1684  pivot:  327 end:  0
+index:  1723  clause:  -416  support:  1039 1685  pivot:  326 end:  0
+index:  1725  clause:  -420  support:  1051 1687  pivot:  325 end:  0
+index:  1727  clause:  -424  support:  1063 1689  pivot:  324 end:  0
+index:  1729  clause:  -428  support:  1075 1691  pivot:  323 end:  0
+index:  1731  clause:  -432  support:  1087 1693  pivot:  322 end:  0
+index:  1733  clause:  -436  support:  1099 1695  pivot:  321 end:  0
+index:  1738  clause:  -377  support:  950 1704  pivot:  375 end:  0
+index:  1739  clause:  -411  support:  1025 1719  pivot:  409 end:  0
+index:  1749  clause:  107  support:  1616 666 1615  pivot:  -108 109 end:  0
+index:  1750  clause:  -105  support:  659 1749  pivot:  -107 end:  0
+index:  1754  clause:  -6  support:  1627 135 1619  pivot:  -48 98 end:  0
+index:  1755  clause:  -68  support:  1754 47  pivot:  -6 end:  0
+index:  1756  clause:  -4  support:  1629 159 1617  pivot:  -46 106 end:  0
+index:  1757  clause:  -62  support:  1756 29  pivot:  -4 end:  0
+index:  1758  clause:  346  support:  1667 861 1641  pivot:  -294 333 end:  0
+index:  1759  clause:  95  support:  1673 132 1651  pivot:  -96 97 end:  0
+index:  1760  clause:  -93  support:  1759 125  pivot:  95 end:  0
+index:  1761  clause:  -94  support:  1759 124  pivot:  95 end:  0
+index:  1762  clause:  103  support:  1750 156 1679  pivot:  -105 104 end:  0
+index:  1763  clause:  -102  support:  1762 148  pivot:  103 end:  0
+index:  1766  clause:  405  support:  1699 1533 1649  pivot:  -404 311 end:  0
+index:  1767  clause:  373  support:  1720 942 1705  pivot:  -371 372 end:  0
+index:  1768  clause:  583  support:  1570 1767  pivot:  -373 end:  0
+index:  1769  clause:  370  support:  1722 933 1707  pivot:  -368 369 end:  0
+index:  1770  clause:  379  support:  1738 957 1706  pivot:  -377 378 end:  0
+index:  1771  clause:  -381  support:  962 1770  pivot:  -379 end:  0
+index:  1772  clause:  413  support:  1739 1032 1721  pivot:  -411 412 end:  0
+index:  1773  clause:  -415  support:  1037 1772  pivot:  -413 end:  0
+index:  1774  clause:  69  support:  1755 51 1663  pivot:  -68 67 end:  0
+index:  1775  clause:  -298  support:  760 1774  pivot:  -69 end:  0
+index:  1776  clause:  -390  support:  989 1775  pivot:  298 end:  0
+index:  1778  clause:  63  support:  1757 33 1665  pivot:  -62 61 end:  0
+index:  1779  clause:  -296  support:  756 1778  pivot:  -63 end:  0
+index:  1780  clause:  -398  support:  1013 1779  pivot:  296 end:  0
+index:  1782  clause:  -5  support:  1763 147 1628  pivot:  -102 47 end:  0
+index:  1783  clause:  -65  support:  1782 38  pivot:  -5 end:  0
+index:  1786  clause:  417  support:  1773 1044 1723  pivot:  -415 416 end:  0
+index:  1787  clause:  -419  support:  1049 1786  pivot:  -417 end:  0
+index:  1790  clause:  66  support:  1783 42 1664  pivot:  -65 64 end:  0
+index:  1791  clause:  -297  support:  758 1790  pivot:  -66 end:  0
+index:  1792  clause:  -394  support:  1001 1791  pivot:  297 end:  0
+index:  1796  clause:  421  support:  1787 1056 1725  pivot:  -419 420 end:  0
+index:  1797  clause:  -423  support:  1061 1796  pivot:  -421 end:  0
+index:  1801  clause:  425  support:  1797 1068 1727  pivot:  -423 424 end:  0
+index:  1802  clause:  -427  support:  1073 1801  pivot:  -425 end:  0
+index:  1804  clause:  429  support:  1802 1080 1729  pivot:  -427 428 end:  0
+index:  1805  clause:  -431  support:  1085 1804  pivot:  -429 end:  0
+index:  1806  clause:  433  support:  1805 1092 1731  pivot:  -431 432 end:  0
+index:  1807  clause:  -435  support:  1097 1806  pivot:  -433 end:  0
+index:  1808  clause:  437  support:  1807 1104 1733  pivot:  -435 436 end:  0
+index:  1809  clause:  -512  support:  1318 1808  pivot:  -437 end:  0
+index:  1810  clause:  -503  support:  1546 1545 1542 1547 1708 1642  pivot:  -502 -336 500 501 329 end:  0
+index:  1811  clause:  -407  support:  1537 1536 1512 1538 1766 1649  pivot:  -406 -336 374 -405 311 end:  0
+index:  1812  clause:  -514  support:  1324 1323 1317 1325 1809 1641  pivot:  -513 -336 511 512 333 end:  0
+index:  1813  clause:  582  support:  1568 1812  pivot:  514 end:  0
+index:  1814  clause:  -348  support:  865 864 858 866 1758 1667  pivot:  -347 -336 345 -346 294 end:  0
+index:  1815  clause:  -41  support:  461 471 467 15 1624 1610  pivot:  -219 221 44 57 222 end:  0
+index:  1816  clause:  -239  support:  1815 699 1609  pivot:  -41 240 end:  0
+index:  1817  clause:  -2  support:  2 12 7 5 1625  pivot:  -53 55 54 56 end:  0
+index:  1820  clause:  113  support:  679 684 655 689 693 686 674 678 753 1614 1611  pivot:  -114 82 -44 -210 208 -37 -112 19 115 211 end:  0
+index:  1821  clause:  -112  support:  676 1820  pivot:  -113 end:  0
+index:  1822  clause:  -386  support:  976 837 123 56 60 762 977 1761 1662  pivot:  -341 -49 -7 -71 72 -299 94 70 end:  0
+index:  1823  clause:  -385  support:  973 972 837 115 762 60 56 116 120 112 111 839 964 65 69 764 965 969 974 1771 1760 1662 1661  pivot:  -384 -341 -49 299 -72 71 7 -92 91 -90 50 342 -8 -74 75 -300 -382 383 381 93 70 73 end:  0
+index:  1824  clause:  387  support:  1823 981 1822  pivot:  -385 386 end:  0
+index:  1825  clause:  -389  support:  986 1824  pivot:  -387 end:  0
+index:  1826  clause:  391  support:  1825 993 1776  pivot:  -389 390 end:  0
+index:  1827  clause:  -393  support:  998 1826  pivot:  -391 end:  0
+index:  1828  clause:  395  support:  1827 1005 1792  pivot:  -393 394 end:  0
+index:  1829  clause:  -397  support:  1010 1828  pivot:  -395 end:  0
+index:  1830  clause:  399  support:  1829 1515 1780  pivot:  -397 398 end:  0
+index:  1831  clause:  -401  support:  1520 1830  pivot:  -399 end:  0
+index:  1832  clause:  532  support:  1831 1606 1826 1814 1813 1812 1811 1810 1808 1780 1776 1772 1770 1769 1768 1767 1717 1702 1698 1697 1695 1693 1691 1689 1687 1685 1684 1682 1680 1677 1674 1671 1668 1649  pivot:  -401 -391 348 -582 514 407 503 -437 398 390 -413 -379 -370 -583 -373 400 584 349 533 321 322 323 324 325 326 327 328 337 338 339 340 343 311 end:  0
+index:  1834  clause:  531  support:  1552 1832  pivot:  -532 end:  0
+index:  1835  clause:  -332  support:  1550 1834  pivot:  -531 end:  0
+index:  1836  clause:  530  support:  1549 1834  pivot:  -531 end:  0
+index:  1839  clause:  -218  support:  825 1835  pivot:  332 end:  0
+index:  1840  clause:  334  support:  1373 1836  pivot:  -530 end:  0
+index:  1841  clause:  529  support:  1372 1836  pivot:  -530 end:  0
+index:  1848  clause:  228  support:  826 1840  pivot:  -334 end:  0
+index:  1849  clause:  -312  support:  1370 1841  pivot:  -529 end:  0
+index:  1850  clause:  528  support:  1369 1841  pivot:  -529 end:  0
+index:  1855  clause:  -223  support:  488 1848  pivot:  -228 end:  0
+index:  1856  clause:  -227  support:  487 1848  pivot:  -228 end:  0
+index:  1858  clause:  -182  support:  787 1849  pivot:  312 end:  0
+index:  1859  clause:  527  support:  1366 1850  pivot:  -528 end:  0
+index:  1864  clause:  526  support:  1363 1859  pivot:  -527 end:  0
+index:  1865  clause:  -335  support:  1361 1864  pivot:  -526 end:  0
+index:  1866  clause:  525  support:  1360 1864  pivot:  -526 end:  0
+index:  1869  clause:  -232  support:  829 1865  pivot:  335 end:  0
+index:  1870  clause:  -330  support:  1358 1866  pivot:  -525 end:  0
+index:  1871  clause:  -331  support:  1357 1866  pivot:  -525 end:  0
+index:  1883  clause:  -212  support:  821 1870  pivot:  330 end:  0
+index:  1887  clause:  -215  support:  823 1871  pivot:  331 end:  0
+index:  1913  clause:  178  support:  160 445 450 443 344 348 161 360 355 352 349 1887 1858  pivot:  -44 -214 213 -39 -177 20 -116 181 180 179 215 182 end:  0
+index:  1914  clause:  -20  support:  347 1913  pivot:  -178 end:  0
+index:  1915  clause:  -177  support:  346 1913  pivot:  -178 end:  0
+index:  1920  clause:  179  support:  352 355 360 160 689 693 686 254 351 1913 1858 1611  pivot:  -180 -181 116 -44 -210 208 -37 -147 -178 182 211 end:  0
+index:  1921  clause:  -147  support:  350 1920  pivot:  -179 end:  0
+index:  1922  clause:  180  support:  355 360 160 454 459 452 251 354 1920 1858 1839  pivot:  -181 116 -44 -217 216 -40 -146 -179 182 218 end:  0
+index:  1923  clause:  -146  support:  353 1922  pivot:  -180 end:  0
+index:  1924  clause:  -40  support:  1923 252 1612  pivot:  -146 -145 end:  0
+index:  1927  clause:  -238  support:  1924 696 1816  pivot:  -40 239 end:  0
+index:  1928  clause:  -43  support:  455 459 451 497 501 491 1869 1839  pivot:  -217 216 -44 -231 229 232 218 end:  0
+index:  1945  clause:  225  support:  1928 480 1815  pivot:  -43 41 end:  0
+index:  1946  clause:  -226  support:  482 477 474 486 1856 1855 1817  pivot:  -224 -42 44 227 223 2 end:  0
+index:  1947  clause:  224  support:  1946 483 1945  pivot:  -226 -225 end:  0
+index:  1948  clause:  42  support:  475 1947  pivot:  -224 end:  0
+index:  1958  clause:  -237  support:  1948 519 1927  pivot:  42 238 end:  0
+index:  1960  clause:  -236  support:  1958 516 1914  pivot:  -237 20 end:  0
+index:  1962  clause:  -235  support:  753 513 1960  pivot:  -19 236 end:  0
+index:  1990  clause:  -37  support:  1921 255 675 1821  pivot:  -147 111 112 end:  0
+index:  1994  clause:  -234  support:  1990 510 1962  pivot:  -37 235 end:  0
+index:  1995  clause:  -233  support:  1994 507 1928  pivot:  -234 43 end:  0
+index:  1996  clause:  -39  support:  443 450 445 490 501 496 495 345 1915 1887 1869  pivot:  -213 214 44 -229 231 -230 176 177 215 232 end:  0
+index:  2003  clause:  38  support:  1996 504 1995  pivot:  -39 233 end:  0
+index:  2004  clause:  -214  support:  446 2003  pivot:  -38 end:  0
+index:  2005  clause:  44  support:  2003 441 1883  pivot:  38 212 end:  0
+index:  2012  clause:  -213  support:  442 2005  pivot:  -44 end:  0
+index:  2015  clause:  0  support:  2012 450 2004 1887  pivot:  -213 214 215 end:  0
+DEGREE: 33

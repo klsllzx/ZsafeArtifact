@@ -1,0 +1,932 @@
+aag 3712 0 72 0 166 1 32
+282 204 282
+346 138 346
+348 1390 348
+486 1589 486
+502 788 502
+508 794 0
+510 833 510
+518 2510 0
+520 2512 0
+522 0 1
+530 3140 0
+532 214 532
+538 214 0
+542 140 542
+548 3226 0
+704 2510 0
+784 212 784
+788 3644 0
+792 3656 0
+794 3674 0
+798 841 798
+800 3685 800
+802 3689 802
+822 3822 0
+832 3858 0
+836 841 0
+840 4132 0
+844 4388 844
+854 789 854
+920 5552 920
+926 216 926
+932 795 932
+934 5576 0
+936 5582 0
+938 5588 0
+940 5594 0
+942 840 0
+952 5 952
+954 71 954
+956 5642 0
+958 5648 0
+1030 6238 1030
+1032 6252 1032
+1098 6254 0
+1120 74 1120
+1122 141 1122
+1124 794 1124
+1126 215 1126
+1128 6290 0
+1130 1 0
+1132 6320 1132
+1134 6574 1134
+1136 6576 0
+1138 6578 0
+1140 6585 1140
+1142 6586 0
+1144 6591 1144
+1146 840 1146
+1148 6592 0
+1150 6608 0
+1152 6614 0
+1156 6626 0
+1158 6640 0
+1160 6646 0
+1164 6658 0
+1306 7098 0
+1308 7104 0
+1310 7108 0
+1312 7110 0
+1314 7112 1314
+1388 7335 1388
+1390 7346 0
+7362
+7365
+7363
+7367
+7369
+7371
+7373
+7375
+7377
+7379
+7381
+7383
+7385
+7387
+7389
+7391
+7393
+7395
+7397
+7399
+7401
+7403
+7405
+7407
+7409
+7411
+7413
+7415
+7417
+7419
+7421
+7423
+7425
+1564 1562 1550
+1576 1575 1573
+1578 1576 1564
+1580 1164 1156
+1582 1165 1157
+1584 1583 1581
+1586 1584 1578
+1588 1586 840
+1600 1159 1150
+1602 1158 1151
+1606 1161 1152
+1608 1160 1153
+1612 1610 1604
+1618 1617 1615
+1620 1618 1612
+1622 1620 1585
+1628 1130 1121
+1664 1662 1656
+1670 1669 1667
+1672 1670 1664
+1674 1673 140
+1676 140 75
+2510 1130 1120
+2512 216 214
+3138 1147 1130
+3140 3138 841
+3224 1130 502
+3226 3224 542
+3640 840 70
+3642 3640 140
+3644 3642 75
+3656 1674 1130
+3674 3672 75
+3680 213 211
+3682 3680 209
+3684 3682 207
+3686 794 73
+3688 3687 4
+3816 840 75
+3818 3816 795
+3820 3818 5
+3822 3820 71
+3850 840 4
+3852 3850 71
+3854 1676 789
+3856 3854 3852
+3858 3856 75
+4132 3854 3641
+4364 4362 4356
+4370 4369 4367
+4372 4370 4364
+4374 345 136
+4376 344 137
+4378 4377 4375
+4380 4378 4372
+4382 347 138
+4384 346 139
+4386 4385 4383
+4388 4386 4380
+5548 927 216
+5550 926 217
+5552 5551 5549
+5574 5573 5571
+5576 5574 1676
+5582 5580 1676
+5588 5586 1676
+5630 5628 958
+5632 5630 956
+5634 5631 957
+5636 5635 5633
+5638 794 75
+5640 5638 72
+5642 5640 5636
+5644 5629 959
+5646 5645 5631
+5648 5646 5640
+6234 1313 1311
+6236 6235 1308
+6238 6237 1307
+6244 6243 1615
+6246 6245 1609
+6248 6247 1607
+6250 6249 1603
+6252 6251 1601
+6254 1622 840
+6280 1130 532
+6286 1628 532
+6288 6286 348
+6290 6288 140
+6296 6295 6293
+6302 6301 6299
+6304 6302 6296
+6306 783 210
+6308 782 211
+6310 6309 6307
+6312 6310 6304
+6314 785 212
+6316 784 213
+6318 6317 6315
+6320 6318 6312
+6550 6548 6542
+6556 6555 6553
+6558 6556 6550
+6560 281 202
+6562 280 203
+6564 6563 6561
+6566 6564 6558
+6568 283 204
+6570 282 205
+6572 6571 6569
+6574 6572 6566
+6576 6290 216
+6578 6280 214
+6580 941 939
+6582 6581 936
+6584 6582 934
+6586 214 140
+6588 938 936
+6590 6588 934
+6592 215 140
+6606 6605 6603
+6608 6606 840
+6638 6637 6635
+6640 6638 3816
+7092 7090 1306
+7094 7091 1307
+7096 7095 7093
+7098 7096 3822
+7102 7101 7091
+7104 7102 3822
+7108 7106 3822
+7110 3822 1313
+7112 959 957
+7334 3687 70
+7362 1131 75
+7364 522 75
+7366 522 4
+7368 522 70
+7370 953 518
+7372 955 518
+7374 953 530
+7376 955 530
+7378 70 4
+7380 1315 942
+7382 1031 822
+7384 1033 942
+7386 836 487
+7388 1098 803
+7390 1389 1098
+7392 522 140
+7394 522 214
+7396 1123 518
+7398 1127 518
+7400 1123 548
+7402 543 538
+7404 1128 533
+7406 1128 921
+7408 1128 845
+7410 1133 1128
+7412 1136 1135
+7414 1138 921
+7416 921 792
+7418 801 520
+7420 832 788
+7422 1142 1141
+7424 1148 1145
+i_clk
+i_dly_ack
+i_dly_data[31]
+i_dly_data[30]
+i_dly_data[29]
+i_dly_data[28]
+i_dly_data[27]
+i_dly_data[26]
+i_dly_data[25]
+i_dly_data[24]
+i_dly_data[23]
+i_dly_data[22]
+i_dly_data[21]
+i_dly_data[20]
+i_dly_data[19]
+i_dly_data[18]
+i_dly_data[17]
+i_dly_data[16]
+i_dly_data[15]
+i_dly_data[14]
+i_dly_data[13]
+i_dly_data[12]
+i_dly_data[11]
+i_dly_data[10]
+i_dly_data[9]
+i_dly_data[8]
+i_dly_data[7]
+i_dly_data[6]
+i_dly_data[5]
+i_dly_data[4]
+i_dly_data[3]
+i_dly_data[2]
+i_dly_data[1]
+i_dly_data[0]
+i_dly_err
+i_dly_stall
+i_reset
+i_wb_addr[31]
+i_wb_addr[30]
+i_wb_addr[29]
+i_wb_addr[28]
+i_wb_addr[27]
+i_wb_addr[26]
+i_wb_addr[25]
+i_wb_addr[24]
+i_wb_addr[23]
+i_wb_addr[22]
+i_wb_addr[21]
+i_wb_addr[20]
+i_wb_addr[19]
+i_wb_addr[18]
+i_wb_addr[17]
+i_wb_addr[16]
+i_wb_addr[15]
+i_wb_addr[14]
+i_wb_addr[13]
+i_wb_addr[12]
+i_wb_addr[11]
+i_wb_addr[10]
+i_wb_addr[9]
+i_wb_addr[8]
+i_wb_addr[7]
+i_wb_addr[6]
+i_wb_addr[5]
+i_wb_addr[4]
+i_wb_addr[3]
+i_wb_addr[2]
+i_wb_addr[1]
+i_wb_addr[0]
+i_wb_cyc
+i_wb_data[31]
+i_wb_data[30]
+i_wb_data[29]
+i_wb_data[28]
+i_wb_data[27]
+i_wb_data[26]
+i_wb_data[25]
+i_wb_data[24]
+i_wb_data[23]
+i_wb_data[22]
+i_wb_data[21]
+i_wb_data[20]
+i_wb_data[19]
+i_wb_data[18]
+i_wb_data[17]
+i_wb_data[16]
+i_wb_data[15]
+i_wb_data[14]
+i_wb_data[13]
+i_wb_data[12]
+i_wb_data[11]
+i_wb_data[10]
+i_wb_data[9]
+i_wb_data[8]
+i_wb_data[7]
+i_wb_data[6]
+i_wb_data[5]
+i_wb_data[4]
+i_wb_data[3]
+i_wb_data[2]
+i_wb_data[1]
+i_wb_data[0]
+i_wb_sel[3]
+i_wb_sel[2]
+i_wb_sel[1]
+i_wb_sel[0]
+i_wb_stb
+i_wb_we
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[31]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[30]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[29]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[28]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[27]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[26]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[25]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[24]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[23]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[22]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[21]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[20]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[19]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[18]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[17]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[16]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[15]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[14]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[13]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[12]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[11]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[10]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[9]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[8]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[7]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[6]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[5]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[4]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[3]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[2]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[1]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:719$1365$0[0]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[31]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[30]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[29]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[28]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[27]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[26]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[25]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[24]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[23]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[22]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[21]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[20]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[19]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[18]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[17]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[16]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[15]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[14]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[13]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[12]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[11]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[10]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[9]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[8]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[7]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[6]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[5]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[4]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[3]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[2]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[1]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:716$1363$0[0]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:712$1361$0
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[31]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[30]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[29]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[28]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[27]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[26]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[25]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[24]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[23]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[22]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[21]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[20]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[19]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[18]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[17]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[16]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[15]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[14]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[13]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[12]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[11]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[10]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[9]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[8]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[7]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[6]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[5]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[4]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[3]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[2]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[1]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1117$1045$0[0]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1115$1044$0[3]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1115$1044$0[2]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1115$1044$0[1]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1115$1044$0[0]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[31]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[30]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[29]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[28]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[27]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[26]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[25]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[24]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[23]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[22]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[21]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[20]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[19]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[18]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[17]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[16]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[15]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[14]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[13]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[12]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[11]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[10]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[9]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[8]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[7]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[6]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[5]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[4]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[3]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[2]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[1]
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1114$1043$0[0]
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1235$1081_CHECK
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1233$1079_CHECK
+$formal$zipcpu-busdelay.sv:446$43_EN
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1131$1073_EN
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1117$1071_EN
+$formal$zipcpu-busdelay.sv:421$38_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:798$1406_EN
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1117$1071_CHECK
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:700$1357$0
+$formal$zipcpu-busdelay.sv:421$38_CHECK
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:798$1406_CHECK
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1104$1066_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:670$1383_CHECK
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1099$1065_EN
+$formal$zipcpu-busdelay.sv:395$33_EN
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1231$1078_EN
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1065$1061_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:738$1394_EN
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1113$1068_CHECK
+$formal$zipcpu-busdelay.sv:407$36_CHECK
+$formal$zipcpu-busdelay.sv:501$48_CHECK
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1150$1075_EN
+$past$zipcpu-busdelay.sv:439$22$0
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1112$1067_EN
+$formal$zipcpu-busdelay.sv:500$47_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:706$1386_EN
+$formal$zipcpu-busdelay.sv:500$47_CHECK
+$past$zipcpu-busdelay.sv:405$10$0
+$formal$zipcpu-busdelay.sv:399$34_EN
+$formal$zipcpu-busdelay.sv:495$46_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:701$1385_EN
+$past$zipcpu-busdelay.sv:404$8$0
+$formal$zipcpu-busdelay.sv:495$46_CHECK
+$formal$zipcpu-busdelay.sv:457$45_EN
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1233$1079_EN
+$past$zipcpu-busdelay.sv:394$2$0
+$past$zipcpu-busdelay.sv:403$7$0[69]
+$past$zipcpu-busdelay.sv:403$7$0[68]
+$past$zipcpu-busdelay.sv:403$7$0[67]
+$past$zipcpu-busdelay.sv:403$7$0[66]
+$past$zipcpu-busdelay.sv:403$7$0[65]
+$past$zipcpu-busdelay.sv:403$7$0[64]
+$past$zipcpu-busdelay.sv:403$7$0[63]
+$past$zipcpu-busdelay.sv:403$7$0[62]
+$past$zipcpu-busdelay.sv:403$7$0[61]
+$past$zipcpu-busdelay.sv:403$7$0[60]
+$past$zipcpu-busdelay.sv:403$7$0[59]
+$past$zipcpu-busdelay.sv:403$7$0[58]
+$past$zipcpu-busdelay.sv:403$7$0[57]
+$past$zipcpu-busdelay.sv:403$7$0[56]
+$past$zipcpu-busdelay.sv:403$7$0[55]
+$past$zipcpu-busdelay.sv:403$7$0[54]
+$past$zipcpu-busdelay.sv:403$7$0[53]
+$past$zipcpu-busdelay.sv:403$7$0[52]
+$past$zipcpu-busdelay.sv:403$7$0[51]
+$past$zipcpu-busdelay.sv:403$7$0[50]
+$past$zipcpu-busdelay.sv:403$7$0[49]
+$past$zipcpu-busdelay.sv:403$7$0[48]
+$past$zipcpu-busdelay.sv:403$7$0[47]
+$past$zipcpu-busdelay.sv:403$7$0[46]
+$past$zipcpu-busdelay.sv:403$7$0[45]
+$past$zipcpu-busdelay.sv:403$7$0[44]
+$past$zipcpu-busdelay.sv:403$7$0[43]
+$past$zipcpu-busdelay.sv:403$7$0[42]
+$past$zipcpu-busdelay.sv:403$7$0[41]
+$past$zipcpu-busdelay.sv:403$7$0[40]
+$past$zipcpu-busdelay.sv:403$7$0[39]
+$past$zipcpu-busdelay.sv:403$7$0[38]
+$past$zipcpu-busdelay.sv:403$7$0[37]
+$past$zipcpu-busdelay.sv:403$7$0[36]
+$past$zipcpu-busdelay.sv:403$7$0[35]
+$past$zipcpu-busdelay.sv:403$7$0[34]
+$past$zipcpu-busdelay.sv:403$7$0[33]
+$past$zipcpu-busdelay.sv:403$7$0[32]
+$past$zipcpu-busdelay.sv:403$7$0[31]
+$past$zipcpu-busdelay.sv:403$7$0[30]
+$past$zipcpu-busdelay.sv:403$7$0[29]
+$past$zipcpu-busdelay.sv:403$7$0[28]
+$past$zipcpu-busdelay.sv:403$7$0[27]
+$past$zipcpu-busdelay.sv:403$7$0[26]
+$past$zipcpu-busdelay.sv:403$7$0[25]
+$past$zipcpu-busdelay.sv:403$7$0[24]
+$past$zipcpu-busdelay.sv:403$7$0[23]
+$past$zipcpu-busdelay.sv:403$7$0[22]
+$past$zipcpu-busdelay.sv:403$7$0[21]
+$past$zipcpu-busdelay.sv:403$7$0[20]
+$past$zipcpu-busdelay.sv:403$7$0[19]
+$past$zipcpu-busdelay.sv:403$7$0[18]
+$past$zipcpu-busdelay.sv:403$7$0[17]
+$past$zipcpu-busdelay.sv:403$7$0[16]
+$past$zipcpu-busdelay.sv:403$7$0[15]
+$past$zipcpu-busdelay.sv:403$7$0[14]
+$past$zipcpu-busdelay.sv:403$7$0[13]
+$past$zipcpu-busdelay.sv:403$7$0[12]
+$past$zipcpu-busdelay.sv:403$7$0[11]
+$past$zipcpu-busdelay.sv:403$7$0[10]
+$past$zipcpu-busdelay.sv:403$7$0[9]
+$past$zipcpu-busdelay.sv:403$7$0[8]
+$past$zipcpu-busdelay.sv:403$7$0[7]
+$past$zipcpu-busdelay.sv:403$7$0[6]
+$past$zipcpu-busdelay.sv:403$7$0[5]
+$past$zipcpu-busdelay.sv:403$7$0[4]
+$past$zipcpu-busdelay.sv:403$7$0[3]
+$past$zipcpu-busdelay.sv:403$7$0[2]
+$past$zipcpu-busdelay.sv:403$7$0[1]
+$past$zipcpu-busdelay.sv:403$7$0[0]
+$formal$zipcpu-busdelay.sv:455$44_EN
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1136$1074_EN
+$formal$zipcpu-busdelay.sv:393$32_EN
+r_addr[31]
+r_addr[30]
+r_addr[29]
+r_addr[28]
+r_addr[27]
+r_addr[26]
+r_addr[25]
+r_addr[24]
+r_addr[23]
+r_addr[22]
+r_addr[21]
+r_addr[20]
+r_addr[19]
+r_addr[18]
+r_addr[17]
+r_addr[16]
+r_addr[15]
+r_addr[14]
+r_addr[13]
+r_addr[12]
+r_addr[11]
+r_addr[10]
+r_addr[9]
+r_addr[8]
+r_addr[7]
+r_addr[6]
+r_addr[5]
+r_addr[4]
+r_addr[3]
+r_addr[2]
+r_addr[1]
+r_addr[0]
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1136$1074_CHECK
+$formal$zipcpu-busdelay.sv:393$32_CHECK
+$formal$zipcpu-busdelay.sv:419$37_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:779$1405_EN
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:717$1364$0[3]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:717$1364$0[2]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:717$1364$0[1]
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:717$1364$0[0]
+$formal$zipcpu-busdelay.sv:440$42_CHECK
+$formal$zipcpu-busdelay.sv:407$36_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:733$1393_EN
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1231$1078_CHECK
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1065$1061_CHECK
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:738$1394_CHECK
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1251$1083_CHECK
+r_sel[3]
+r_sel[2]
+r_sel[1]
+r_sel[0]
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1115$1070_CHECK
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1195$1086_EN
+f_wbs.MXWAIT.f_ackwait_count[3]
+f_wbs.MXWAIT.f_ackwait_count[2]
+f_wbs.MXWAIT.f_ackwait_count[1]
+f_wbs.MXWAIT.f_ackwait_count[0]
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1114$1069_CHECK
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1237$1082_EN
+$past$zipcpu-busdelay.sv:420$15$0
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:716$1389_CHECK
+$formal$zipcpu-busdelay.sv:423$39_EN
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1124$1072_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:837$1400_CHECK
+$formal$zipcpu-busdelay.sv:403$35_CHECK
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:671$1384_CHECK
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:715$1388_CHECK
+$formal$zipcpu-busdelay.sv:419$37_CHECK
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:779$1405_CHECK
+$techmap\f_wbs.$past$zipcpu-busdelay.sv:715$1362$0
+$formal$zipcpu-busdelay.sv:434$41_CHECK
+$past$zipcpu-busdelay.sv:397$4$0
+$formal$zipcpu-busdelay.sv:446$43_CHECK
+f_wbs.f_nreqs[3]
+f_wbs.f_nreqs[2]
+f_wbs.f_nreqs[1]
+f_wbs.f_nreqs[0]
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1177$1085_EN
+f_wbs.f_nacks[3]
+f_wbs.f_nacks[2]
+f_wbs.f_nacks[1]
+f_wbs.f_nacks[0]
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1068$1063_CHECK
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1069$1064_CHECK
+f_wbm.MXSTALL.f_stall_count[3]
+f_wbm.MXSTALL.f_stall_count[2]
+f_wbm.MXSTALL.f_stall_count[1]
+f_wbm.MXSTALL.f_stall_count[0]
+$past$zipcpu-busdelay.sv:404$9$0
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1195$1086_CHECK
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1234$1080_CHECK
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1251$1083_EN
+$formal$zipcpu-busdelay.sv:403$35_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:752$1395_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:838$1401_CHECK
+$techmap\f_wbm.$past$zipcpu-busdelay.sv:1113$1042$0
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:840$1402_EN
+$formal$zipcpu-busdelay.sv:434$41_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:854$1403_CHECK
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:854$1403_EN
+$formal$zipcpu-busdelay.sv:440$42_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:857$1404_CHECK
+$past$zipcpu-busdelay.sv:392$1$0
+$past$zipcpu-busdelay.sv:445$23$0
+$formal$zipcpu-busdelay.sv:457$45_CHECK
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:668$1382_CHECK
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:714$1387_EN
+f_past_valid
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:717$1390_CHECK
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:719$1391_CHECK
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:719$1391_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:726$1392_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:834$1398_CHECK
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:834$1398_EN
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:836$1399_CHECK
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1104$1066_CHECK
+$techmap\f_wbs.$formal$zipcpu-busdelay.sv:836$1399_EN
+f_wbm.f_nacks[3]
+f_wbm.f_nacks[2]
+f_wbm.f_nacks[1]
+f_wbm.f_nacks[0]
+f_wbm.f_nreqs[3]
+f_wbm.f_nreqs[2]
+f_wbm.f_nreqs[1]
+f_wbm.f_nreqs[0]
+f_pending[69]
+f_pending[68]
+f_pending[67]
+f_pending[66]
+f_pending[65]
+f_pending[64]
+f_pending[63]
+f_pending[62]
+f_pending[61]
+f_pending[60]
+f_pending[59]
+f_pending[58]
+f_pending[57]
+f_pending[56]
+f_pending[55]
+f_pending[54]
+f_pending[53]
+f_pending[52]
+f_pending[51]
+f_pending[50]
+f_pending[49]
+f_pending[48]
+f_pending[47]
+f_pending[46]
+f_pending[45]
+f_pending[44]
+f_pending[43]
+f_pending[42]
+f_pending[41]
+f_pending[40]
+f_pending[39]
+f_pending[38]
+f_pending[37]
+f_pending[36]
+f_pending[35]
+f_pending[34]
+f_pending[33]
+f_pending[32]
+f_pending[31]
+f_pending[30]
+f_pending[29]
+f_pending[28]
+f_pending[27]
+f_pending[26]
+f_pending[25]
+f_pending[24]
+f_pending[23]
+f_pending[22]
+f_pending[21]
+f_pending[20]
+f_pending[19]
+f_pending[18]
+f_pending[17]
+f_pending[16]
+f_pending[15]
+f_pending[14]
+f_pending[13]
+f_pending[12]
+f_pending[11]
+f_pending[10]
+f_pending[9]
+f_pending[8]
+f_pending[7]
+f_pending[6]
+f_pending[5]
+f_pending[4]
+f_pending[3]
+f_pending[2]
+f_pending[1]
+f_pending[0]
+f_wbm.MXWAIT.f_ackwait_count[3]
+f_wbm.MXWAIT.f_ackwait_count[2]
+f_wbm.MXWAIT.f_ackwait_count[1]
+f_wbm.MXWAIT.f_ackwait_count[0]
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1177$1085_CHECK
+f_wbs.MXSTALL.f_stall_count[3]
+f_wbs.MXSTALL.f_stall_count[2]
+f_wbs.MXSTALL.f_stall_count[1]
+f_wbs.MXSTALL.f_stall_count[0]
+r_data[31]
+r_data[30]
+r_data[29]
+r_data[28]
+r_data[27]
+r_data[26]
+r_data[25]
+r_data[24]
+r_data[23]
+r_data[22]
+r_data[21]
+r_data[20]
+r_data[19]
+r_data[18]
+r_data[17]
+r_data[16]
+r_data[15]
+r_data[14]
+r_data[13]
+r_data[12]
+r_data[11]
+r_data[10]
+r_data[9]
+r_data[8]
+r_data[7]
+r_data[6]
+r_data[5]
+r_data[4]
+r_data[3]
+r_data[2]
+r_data[1]
+r_data[0]
+$techmap\f_wbm.$formal$zipcpu-busdelay.sv:1254$1084_CHECK
+r_stb
+r_we
+$past$zipcpu-busdelay.sv:400$5$0
+$past$zipcpu-busdelay.sv:407$11$0[69]
+$past$zipcpu-busdelay.sv:407$11$0[68]
+$past$zipcpu-busdelay.sv:407$11$0[67]
+$past$zipcpu-busdelay.sv:407$11$0[66]
+$past$zipcpu-busdelay.sv:407$11$0[65]
+$past$zipcpu-busdelay.sv:407$11$0[64]
+$past$zipcpu-busdelay.sv:407$11$0[63]
+$past$zipcpu-busdelay.sv:407$11$0[62]
+$past$zipcpu-busdelay.sv:407$11$0[61]
+$past$zipcpu-busdelay.sv:407$11$0[60]
+$past$zipcpu-busdelay.sv:407$11$0[59]
+$past$zipcpu-busdelay.sv:407$11$0[58]
+$past$zipcpu-busdelay.sv:407$11$0[57]
+$past$zipcpu-busdelay.sv:407$11$0[56]
+$past$zipcpu-busdelay.sv:407$11$0[55]
+$past$zipcpu-busdelay.sv:407$11$0[54]
+$past$zipcpu-busdelay.sv:407$11$0[53]
+$past$zipcpu-busdelay.sv:407$11$0[52]
+$past$zipcpu-busdelay.sv:407$11$0[51]
+$past$zipcpu-busdelay.sv:407$11$0[50]
+$past$zipcpu-busdelay.sv:407$11$0[49]
+$past$zipcpu-busdelay.sv:407$11$0[48]
+$past$zipcpu-busdelay.sv:407$11$0[47]
+$past$zipcpu-busdelay.sv:407$11$0[46]
+$past$zipcpu-busdelay.sv:407$11$0[45]
+$past$zipcpu-busdelay.sv:407$11$0[44]
+$past$zipcpu-busdelay.sv:407$11$0[43]
+$past$zipcpu-busdelay.sv:407$11$0[42]
+$past$zipcpu-busdelay.sv:407$11$0[41]
+$past$zipcpu-busdelay.sv:407$11$0[40]
+$past$zipcpu-busdelay.sv:407$11$0[39]
+$past$zipcpu-busdelay.sv:407$11$0[38]
+$past$zipcpu-busdelay.sv:407$11$0[37]
+$past$zipcpu-busdelay.sv:407$11$0[36]
+$past$zipcpu-busdelay.sv:407$11$0[35]
+$past$zipcpu-busdelay.sv:407$11$0[34]
+$past$zipcpu-busdelay.sv:407$11$0[33]
+$past$zipcpu-busdelay.sv:407$11$0[32]
+$past$zipcpu-busdelay.sv:407$11$0[31]
+$past$zipcpu-busdelay.sv:407$11$0[30]
+$past$zipcpu-busdelay.sv:407$11$0[29]
+$past$zipcpu-busdelay.sv:407$11$0[28]
+$past$zipcpu-busdelay.sv:407$11$0[27]
+$past$zipcpu-busdelay.sv:407$11$0[26]
+$past$zipcpu-busdelay.sv:407$11$0[25]
+$past$zipcpu-busdelay.sv:407$11$0[24]
+$past$zipcpu-busdelay.sv:407$11$0[23]
+$past$zipcpu-busdelay.sv:407$11$0[22]
+$past$zipcpu-busdelay.sv:407$11$0[21]
+$past$zipcpu-busdelay.sv:407$11$0[20]
+$past$zipcpu-busdelay.sv:407$11$0[19]
+$past$zipcpu-busdelay.sv:407$11$0[18]
+$past$zipcpu-busdelay.sv:407$11$0[17]
+$past$zipcpu-busdelay.sv:407$11$0[16]
+$past$zipcpu-busdelay.sv:407$11$0[15]
+$past$zipcpu-busdelay.sv:407$11$0[14]
+$past$zipcpu-busdelay.sv:407$11$0[13]
+$past$zipcpu-busdelay.sv:407$11$0[12]
+$past$zipcpu-busdelay.sv:407$11$0[11]
+$past$zipcpu-busdelay.sv:407$11$0[10]
+$past$zipcpu-busdelay.sv:407$11$0[9]
+$past$zipcpu-busdelay.sv:407$11$0[8]
+$past$zipcpu-busdelay.sv:407$11$0[7]
+$past$zipcpu-busdelay.sv:407$11$0[6]
+$past$zipcpu-busdelay.sv:407$11$0[5]
+$past$zipcpu-busdelay.sv:407$11$0[4]
+$past$zipcpu-busdelay.sv:407$11$0[3]
+$past$zipcpu-busdelay.sv:407$11$0[2]
+$past$zipcpu-busdelay.sv:407$11$0[1]
+$past$zipcpu-busdelay.sv:407$11$0[0]

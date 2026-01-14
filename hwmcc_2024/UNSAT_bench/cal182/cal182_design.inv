@@ -1,0 +1,68 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/cal182/Alice_merged.aag
+Found Lemma: 34
+Lemma: [6244, -6865, 7795, -8319, 9157]
+Lemma: [6244, 6866, 7795, -8319, 9157]
+Lemma: [6244, 7795, -8074, -8319, 9157]
+Lemma: [6244, 8037, -8319, 9157]
+Lemma: [-6244, -7604, 8074, 9119, 9157]
+Lemma: [-6244, -7604, 8319, 9119, 9157]
+Lemma: [-6244, 8037, 8319, 9157]
+Lemma: [-6244, 8280, 8319, 9157]
+Lemma: [6246, -6860, 9157]
+Lemma: [-6246, 6860, 9157]
+Lemma: [6247, -8076, -8077, 9157]
+Lemma: [-6247, 8076, 8280, 9157]
+Lemma: [6248, -8077, 8280, 9157]
+Lemma: [-6248, 8077, 8280, 9157]
+Lemma: [6249, -8078, 8280, 9157]
+Lemma: [-6249, 8078, 8280, 9157]
+Lemma: [6821, -8212, 9157]
+Lemma: [-6821, 8212, 9157]
+Lemma: [6865, -8161, 8280, 9157]
+Lemma: [-6865, 8161, 9110, 9157]
+Lemma: [6866, -8162, 8280, 9157]
+Lemma: [-6866, 8162, 8280, 9157]
+Lemma: [7604, 7795, -8074, -8319, 9157]
+Lemma: [7604, 8037, -8074, 9110, 9157]
+Lemma: [-7604, 8037, 8074, 8280, 9157]
+Lemma: [-7604, 8074, 8280, 9057, 9157]
+Lemma: [7795, 8280, -9119, 9157]
+Lemma: [-7795, 9110, 9119, 9157]
+Lemma: [7841, -8079, 9157]
+Lemma: [-7841, 8079, 9157]
+Lemma: [8037, -9057, 9157]
+Lemma: [-8037, 9057, 9157]
+Lemma: [8280, -9110, 9157]
+Lemma: [-8280, 9110, 9157]
+inductive invariant verified with 34 lemmas!
+[0, 0, 0, 0, 0, 0, 41]
+2827 1 14 3 0 34 0 
+SolverStatistic {
+    num_solve: 711,
+    avg_decide_var: 0.003758,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.25s,
+    num_mic: 80,
+    avg_mic_cube_len: 4.762500,
+    avg_po_cube_len: 10.209677,
+    mic_drop: success: 46, fail: 323, success rate: 12.47%,
+    num_down: 369,
+    num_down_sat: 442,
+    ctp: success: 0, fail: 50, success rate: 0.00%,
+    num_get_bad: 10,
+    overall_block_time: 59.130962ms,
+    block_get_bad_time: 678.781µs,
+    block_get_predecessor_time: 9.188175ms,
+    block_blocked_time: 10.18206ms,
+    block_mic_time: 35.029783ms,
+    block_push_time: 1.791095ms,
+    overall_propagate_time: 9.295477ms,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

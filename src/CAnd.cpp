@@ -1,0 +1,199 @@
+#include "CAnd.h"
+#include <iostream>
+#include <vector>
+#include "polynomial.h"
+#include "CClause.h"
+#include "CWire.h"
+using namespace std;
+/*
+CAnd::CAnd(int64_t _output, vector<int64_t> _inputs){
+    this->output = _output;  //output of the and gate
+    this->inputs = _inputs; //inputs of the and gate
+
+    this->enc_output = wrap(_output); //encoded output of the and gate
+    this->neg_enc_ouput = get_negate(this->enc_output); //negated encoded output of the and gate
+    this->output_poly = polynomial(vector<uint64_t>{this->enc_output}); //polynomial representation of the output
+    this->neg_output_poly = polynomial(vector<uint64_t>{this->neg_enc_ouput}); //polynomial representation of the negated output
+
+    vector<uint64_t> out_neg_ins; 
+    vector<int64_t> plain_out_neg_ins; 
+    
+    vector<clause> poly_clauses;
+    vector<vector<int64_t>> plain_clauses;
+    for (auto & input : this->inputs){
+        uint64_t enc_input = wrap(input);
+        this->enc_inputs.emplace_back(enc_input);
+        uint64_t neg_enc_input = get_negate(enc_input);
+        this->neg_enc_inputs.emplace_back(neg_enc_input);
+        this->inputs_poly.emplace_back(polynomial(vector<uint64_t>{enc_input}));
+        this->neg_inputs_poly.emplace_back(polynomial(vector<uint64_t>{neg_enc_input}));
+
+        out_neg_ins.emplace_back(neg_enc_input);
+        plain_out_neg_ins.emplace_back(-input);
+
+        vector<uint64_t> neg_out_in{this->neg_enc_ouput, enc_input};
+        this->cclauses.emplace_back(neg_out_in,vector<int64_t>{-this->output, input});
+
+    }
+    out_neg_ins.emplace_back(this->enc_output);
+    plain_out_neg_ins.emplace_back(this->output); 
+
+    this->cclauses.emplace_back(out_neg_ins,plain_out_neg_ins);
+    this->prove_Tseytin();
+
+}
+*/
+
+
+
+
+
+CAnd CAnd::unroll(uint64_t bound,int64_t interval) {
+
+
+    assert(interval * bound  < ( 1LL << BOUND_SZ ) ); //avoid collision
+    vector<int64_t> inputs;
+    for (auto & input : this->inputs){
+        inputs.emplace_back(input.aag_index);
+    }
+    CAnd unroll_and(this->output.aag_index, inputs, bound, bound * interval);
+    this->output.value_poly.BoundCheck(unroll_and.output.value_poly, bound);
+    this->output.neg_value_poly.BoundCheck(unroll_and.output.neg_value_poly, bound);
+    for (size_t i = 0; i < this->inputs.size(); i++){
+        this->inputs[i].value_poly.BoundCheck(unroll_and.inputs[i].value_poly, bound);
+        this->inputs[i].neg_value_poly.BoundCheck(unroll_and.inputs[i].neg_value_poly, bound);
+    }
+    return unroll_and;
+    
+}
+
+/*
+CAnd::CAnd(int64_t _output, vector<int64_t> _inputs, uint64_t _bound, int64_t _offset){
+    this->bound = _bound;
+    // bound decide the encode value
+    // offset decide the plain value
+    this->output = CWire(_output,_bound,_offset); //output of the and gate
+    for(auto & input : _inputs){
+      this->inputs.emplace_back(input,_bound,_offset);
+    }
+
+    vector<uint64_t> out_neg_ins; 
+    vector<int64_t> plain_out_neg_ins; 
+    
+    for (auto & input : this->inputs){
+        out_neg_ins.emplace_back(input.neg_enc_value);
+        plain_out_neg_ins.emplace_back(-input.value);
+
+        vector<uint64_t> neg_out_in{this->output.neg_enc_value, input.enc_value};
+        this->cclauses.emplace_back(neg_out_in,vector<int64_t>{-this->output.value, input.value});
+
+    }
+    out_neg_ins.emplace_back(this->output.enc_value);
+    plain_out_neg_ins.emplace_back(this->output.value); 
+
+    this->cclauses.emplace_back(out_neg_ins,plain_out_neg_ins);
+    this->prove_Tseytin();
+
+}
+*/
+
+void CAnd::prove_Tseytin(){
+    for (size_t i = 0; i < this->inputs.size(); i++){
+        this->cclauses[i].poly_clause.poly.ProductEqual(this->output.neg_value_poly, this->inputs[i].value_poly);
+    }
+    vector<polynomial> p;
+    p.reserve(this->inputs.size() + 1);
+    // p.insert(p.end(), this->neg_inputs_poly.begin(), this->neg_inputs_poly.end());
+    for (size_t i = 0; i < this->inputs.size(); i++){
+        p.emplace_back(this->inputs[i].neg_value_poly);
+    }
+    p.emplace_back(this->output.value_poly);
+    this->cclauses[this->inputs.size()].poly_clause.poly.ProductEqual(p);
+    // cout << "checking zero MAC: " <<  *this << endl;
+    // check_zero_MAC(zero_block, 1);
+    // this->clauses[this->inputs.size()].poly.ProductEqual(this->output_poly,this->neg_inputs_poly[0], this->neg_inputs_poly[1]);
+
+}
+
+/* 
+when keeping the aig unchanged 
+
+for and gate 
+        182 1 1 
+        182 1 24
+
+how to commit it in a elegent way
+*/
+CAnd::CAnd(int64_t _output, vector<int64_t> _inputs, uint64_t _bound, int64_t _offset){
+    this->bound = _bound;
+    // bound decide the encode value
+    // offset decide the plain value
+    this->output = CWire(_output,_bound,_offset); //output of the and gate
+    for(auto & input : _inputs){
+      this->inputs.emplace_back(input,_bound,_offset);
+    }
+
+    vector<uint64_t> out_neg_ins; 
+    vector<int64_t> plain_out_neg_ins; 
+    vector<polynomial> p; 
+    /*
+    for and gate generated by MCHyper:
+    the Tseytin transformation is
+    and gate 182 2 2 -> -182 2 / -182 2 / 182 -2 -2 
+    the third case has bug when calling witness_generator
+    as the resolution proof will optimize 182 -2 -2 to 182 -2
+    for example 
+    bp: 182 -2 -2  ap: 2 136    -> res: 136 182  pivot 2 npivot -2
+    but in witness_generator we need to prove 
+    assert(divide(w0, resp*pivot_p, ap));
+    assert(divide(w1, resp*neg_pivot_p, bp));
+    obviously, (136 182 -2) / (182 -2 -2 ) is not divideble
+    We need to clean the clause after Tseytin transformation
+    As the property AIG generated by MCHyper is public
+    We can do:
+    when we parse the aig from property
+    like 182 2 2
+    We modify it to 182 2 1 to avoid duplication
+    */
+    for (auto & input : this->inputs){
+        assert(!(input.aag_index == 0 && party == ALICE));
+        if (input.aag_index == 1 )
+
+        {   
+            // cout << "introduce tautology issue" << endl;
+            out_neg_ins.emplace_back(input.neg_enc_value);
+            p.emplace_back(input.neg_value_poly);
+
+            vector<uint64_t> tautology{this->output.neg_enc_value, this->output.enc_value};
+            padding(tautology);
+            this->cclauses.emplace_back(tautology,vector<int64_t>{-this->output.value,this->output.value});
+            this->cclauses.back().poly_clause.poly.ProductEqual(this->output.value_poly,this->output.neg_value_poly);
+        }else{
+
+            plain_out_neg_ins.emplace_back(-input.value);
+            out_neg_ins.emplace_back(input.neg_enc_value);
+            p.emplace_back(input.neg_value_poly);
+
+            vector<uint64_t> neg_out_in{this->output.neg_enc_value, input.enc_value};
+            padding(neg_out_in);
+            this->cclauses.emplace_back(neg_out_in,vector<int64_t>{-this->output.value, input.value});
+            //Tseytin check 
+            this->cclauses.back().poly_clause.poly.ProductEqual(this->output.neg_value_poly, input.value_poly);
+        }
+        //Tseytin check 
+        // this->cclauses.back().poly_clause.poly.ProductEqual(this->output.neg_value_poly, input.value_poly);
+        // p.emplace_back(input.neg_value_poly);
+    }
+
+
+    out_neg_ins.emplace_back(this->output.enc_value);
+    padding(out_neg_ins);
+    plain_out_neg_ins.emplace_back(this->output.value); 
+    p.emplace_back(this->output.value_poly);
+    this->cclauses.emplace_back(out_neg_ins,plain_out_neg_ins);
+    // this->prove_Tseytin();
+
+    //Tseytin check 
+    this->cclauses.back().poly_clause.poly.ProductEqual(p);
+
+}

@@ -1,0 +1,56 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/Problem02_label10/Alice_merged.aag
+Found Lemma: 22
+Lemma: [484, 553, 2865]
+Lemma: [484, 554, 2865]
+Lemma: [484, 555, 2865]
+Lemma: [484, 556, 2865]
+Lemma: [484, 557, 2865]
+Lemma: [484, 559, 2865]
+Lemma: [484, 560, 2865]
+Lemma: [484, 562, 2865]
+Lemma: [484, 563, 2865]
+Lemma: [484, 564, 2865]
+Lemma: [484, 566, 2865]
+Lemma: [484, 567, 2865]
+Lemma: [484, 569, 2865]
+Lemma: [484, 570, 2865]
+Lemma: [484, 571, 2865]
+Lemma: [484, 576, 2865]
+Lemma: [484, 577, 2865]
+Lemma: [484, 579, 2865]
+Lemma: [484, 580, 2865]
+Lemma: [484, 582, 2865]
+Lemma: [484, 1231, 2865]
+Lemma: [7926]
+inductive invariant verified with 22 lemmas!
+[0, 0, 0, 0, 0, 22]
+229 1 1 0 22 
+SolverStatistic {
+    num_solve: 203,
+    avg_decide_var: 0.484701,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.04s,
+    num_mic: 26,
+    avg_mic_cube_len: 2.807692,
+    avg_po_cube_len: 101.147368,
+    mic_drop: success: 2, fail: 71, success rate: 2.74%,
+    num_down: 73,
+    num_down_sat: 103,
+    ctp: success: 0, fail: 23, success rate: 0.00%,
+    num_get_bad: 5,
+    overall_block_time: 19.63937ms,
+    block_get_bad_time: 6.357µs,
+    block_get_predecessor_time: 4.773568ms,
+    block_blocked_time: 4.600653ms,
+    block_mic_time: 8.527442ms,
+    block_push_time: 1.221561ms,
+    overall_propagate_time: 3.074957ms,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

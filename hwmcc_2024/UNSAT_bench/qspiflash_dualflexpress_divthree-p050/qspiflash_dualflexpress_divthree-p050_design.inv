@@ -1,0 +1,93 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/qspiflash_dualflexpress_divthree-p050/Alice_merged.aag
+Found Lemma: 59
+Lemma: [195, 449]
+Lemma: [195, 663]
+Lemma: [196, 449]
+Lemma: [309, 522]
+Lemma: [309, 523]
+Lemma: [309, 524]
+Lemma: [309, 525]
+Lemma: [309, 526]
+Lemma: [-310, 522]
+Lemma: [-310, 523]
+Lemma: [-310, 524]
+Lemma: [-310, 525]
+Lemma: [-310, 526]
+Lemma: [-311, 461]
+Lemma: [-311, 521]
+Lemma: [-311, 522]
+Lemma: [-311, 523]
+Lemma: [-311, 524]
+Lemma: [-311, 525]
+Lemma: [-311, 526]
+Lemma: [-312, 521]
+Lemma: [317, 522]
+Lemma: [449, 663]
+Lemma: [461, 595]
+Lemma: [461, -674]
+Lemma: [463, 522]
+Lemma: [463, 523]
+Lemma: [463, 524]
+Lemma: [463, 525]
+Lemma: [463, 526]
+Lemma: [464, 466, 524]
+Lemma: [464, 522]
+Lemma: [464, 523]
+Lemma: [464, -674]
+Lemma: [-464, -465, -466, 522]
+Lemma: [-464, -465, 523]
+Lemma: [-464, -465, 524]
+Lemma: [-464, 525]
+Lemma: [-464, 526]
+Lemma: [465, 522]
+Lemma: [465, 525]
+Lemma: [465, 526]
+Lemma: [466, 523]
+Lemma: [466, 525]
+Lemma: [-466, 524]
+Lemma: [-466, 526]
+Lemma: [512, 525]
+Lemma: [512, 613]
+Lemma: [522, -595]
+Lemma: [522, -674]
+Lemma: [523, -595]
+Lemma: [523, -674]
+Lemma: [524, -595]
+Lemma: [524, -674]
+Lemma: [525, -595]
+Lemma: [525, -674]
+Lemma: [526, -595]
+Lemma: [526, -674]
+Lemma: [614]
+inductive invariant verified with 59 lemmas!
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 187]
+164 2 5 4 5 4 5 3 4 6 6 5 2 2 1 1 1 1 2 1 1 0 59 
+SolverStatistic {
+    num_solve: 2730,
+    avg_decide_var: 0.415564,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.06s,
+    num_mic: 206,
+    avg_mic_cube_len: 3.334951,
+    avg_po_cube_len: 10.885336,
+    mic_drop: success: 109, fail: 544, success rate: 16.69%,
+    num_down: 653,
+    num_down_sat: 671,
+    ctp: success: 0, fail: 502, success rate: 0.00%,
+    num_get_bad: 23,
+    overall_block_time: 31.322764ms,
+    block_get_bad_time: 48.564µs,
+    block_get_predecessor_time: 7.470037ms,
+    block_blocked_time: 5.047228ms,
+    block_mic_time: 18.752371ms,
+    block_push_time: 2.216093ms,
+    overall_propagate_time: 11.103611ms,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

@@ -1,0 +1,114 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/qspiflash_dualflexpress_divthree-p061/Alice_merged.aag
+Found Lemma: 80
+Lemma: [195, 449]
+Lemma: [195, 508, 512]
+Lemma: [195, 663]
+Lemma: [-195, -461, -462, -463, -464, -465, -466, 674]
+Lemma: [196, 449]
+Lemma: [-196, -461, -462, -463, -464, -465, -466, 674]
+Lemma: [-196, 663]
+Lemma: [247, -257, 502]
+Lemma: [247, -259, 503]
+Lemma: [247, -261, 504]
+Lemma: [247, -263, 505]
+Lemma: [247, -265, 506]
+Lemma: [247, -267, 507]
+Lemma: [247, -269, 508]
+Lemma: [247, -271, 509]
+Lemma: [-247, 257, 502]
+Lemma: [-247, 259, 503]
+Lemma: [-247, 261, 504]
+Lemma: [-247, 263, 505]
+Lemma: [-247, 265, 506]
+Lemma: [-247, 267, 507]
+Lemma: [-247, 269, 508]
+Lemma: [-247, 271, 509]
+Lemma: [248, -258, 502]
+Lemma: [248, -260, 503]
+Lemma: [248, -262, 504]
+Lemma: [248, -264, 505]
+Lemma: [248, -266, 506]
+Lemma: [248, -268, 507]
+Lemma: [248, -270, 508]
+Lemma: [248, -272, 509]
+Lemma: [-248, 258, 502]
+Lemma: [-248, 260, 503]
+Lemma: [-248, 262, 504]
+Lemma: [-248, 264, 505]
+Lemma: [-248, 266, 506]
+Lemma: [-248, 268, 507]
+Lemma: [-248, 270, 508]
+Lemma: [-248, 272, 509]
+Lemma: [317, 512, -674]
+Lemma: [361]
+Lemma: [449, 663]
+Lemma: [-449, 502, -674]
+Lemma: [461, -674]
+Lemma: [-461, 504]
+Lemma: [-461, 505]
+Lemma: [-461, 506]
+Lemma: [-461, 507]
+Lemma: [-461, 508]
+Lemma: [-461, 509]
+Lemma: [463, 464, 508]
+Lemma: [463, 464, 509]
+Lemma: [463, -464, 504]
+Lemma: [463, -464, 505]
+Lemma: [463, 506]
+Lemma: [463, 507]
+Lemma: [-463, -464, 466, 509]
+Lemma: [-463, -464, 508]
+Lemma: [465, 504]
+Lemma: [465, 505]
+Lemma: [465, 508]
+Lemma: [465, 509]
+Lemma: [-465, -466, 502]
+Lemma: [-465, 503]
+Lemma: [-465, 506]
+Lemma: [-465, 507]
+Lemma: [466, 504]
+Lemma: [466, 506]
+Lemma: [466, 508]
+Lemma: [-466, 505]
+Lemma: [-466, 507]
+Lemma: [-466, 509]
+Lemma: [503, -674]
+Lemma: [504, -674]
+Lemma: [505, -674]
+Lemma: [506, -674]
+Lemma: [507, -674]
+Lemma: [508, -674]
+Lemma: [509, -674]
+Lemma: [512, 613]
+inductive invariant verified with 80 lemmas!
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 229, 70]
+168 2 6 3 13 10 8 6 8 2 2 4 8 7 8 9 7 5 3 2 1 1 1 1 1 1 1 1 1 1 0 80 
+SolverStatistic {
+    num_solve: 6505,
+    avg_decide_var: 0.413161,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.11s,
+    num_mic: 473,
+    avg_mic_cube_len: 4.084567,
+    avg_po_cube_len: 12.035667,
+    mic_drop: success: 330, fail: 1522, success rate: 17.82%,
+    num_down: 1852,
+    num_down_sat: 2118,
+    ctp: success: 0, fail: 1046, success rate: 0.00%,
+    num_get_bad: 32,
+    overall_block_time: 72.342204ms,
+    block_get_bad_time: 47.564µs,
+    block_get_predecessor_time: 15.07278ms,
+    block_blocked_time: 8.833149ms,
+    block_mic_time: 50.228224ms,
+    block_push_time: 3.734927ms,
+    overall_propagate_time: 24.491467ms,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

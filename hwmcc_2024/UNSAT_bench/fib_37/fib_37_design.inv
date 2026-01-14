@@ -1,0 +1,101 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/fib_37/Alice_merged.aag
+Found Lemma: 67
+Lemma: [4]
+Lemma: [5]
+Lemma: [6]
+Lemma: [7]
+Lemma: [8]
+Lemma: [9]
+Lemma: [10]
+Lemma: [11]
+Lemma: [12]
+Lemma: [13]
+Lemma: [14]
+Lemma: [-15, 53]
+Lemma: [-16, -17, -18, -19, -20, -21, -22, 53]
+Lemma: [-16, 53, 54]
+Lemma: [17, 18, 19, 20, -39, 53, 54]
+Lemma: [17, 18, -37, 53, 54]
+Lemma: [17, 19, 20, -37, -39, 53, 54]
+Lemma: [17, 19, 21, -37, -39, -40, 53, 54]
+Lemma: [17, -36, 53, 54]
+Lemma: [-17, 53, 54, 55]
+Lemma: [18, -19, 53, 54, 56, 57]
+Lemma: [18, -36, -37, 53, 54]
+Lemma: [-18, 19, 53, 54, 56, 57]
+Lemma: [-18, -19, -36, 53, 54, 57]
+Lemma: [-18, -19, 53, 54, 55, 57]
+Lemma: [19, 21, -36, -37, -39, -40, 53, 54]
+Lemma: [23]
+Lemma: [24]
+Lemma: [25]
+Lemma: [26]
+Lemma: [27]
+Lemma: [28]
+Lemma: [29]
+Lemma: [30]
+Lemma: [31]
+Lemma: [32]
+Lemma: [33]
+Lemma: [-34]
+Lemma: [-35]
+Lemma: [36]
+Lemma: [-36, -37, 53, 54, 56]
+Lemma: [-36, 53, 54, 55]
+Lemma: [37]
+Lemma: [-37, 53, 54, 55, 56]
+Lemma: [-38]
+Lemma: [-39, -40, -41, 53, 54, 57]
+Lemma: [-39, -40, 53, 54, 57, 59]
+Lemma: [-39, -40, 53, 54, 57, 60]
+Lemma: [-39, -41, 53, 54, 57, 59]
+Lemma: [-39, 53, 54, 57, 58]
+Lemma: [-39, 53, 54, 57, 59, 60]
+Lemma: [-40, -41, 53, 54, 57, 58]
+Lemma: [-40, 53, 54, 57, 58, 59]
+Lemma: [-40, 53, 54, 57, 58, 60]
+Lemma: [-41, 53, 54, 57, 58, 59]
+Lemma: [42]
+Lemma: [43]
+Lemma: [44]
+Lemma: [45]
+Lemma: [46]
+Lemma: [47]
+Lemma: [48]
+Lemma: [49]
+Lemma: [50]
+Lemma: [51]
+Lemma: [52]
+Lemma: [53, 54, 57, 58, 59, 60]
+inductive invariant verified with 67 lemmas!
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2802, 30]
+57 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 33 3 2 2 1 1 1 0 22 45 
+SolverStatistic {
+    num_solve: 28165,
+    avg_decide_var: 0.654768,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.31s,
+    num_mic: 1973,
+    avg_mic_cube_len: 4.669032,
+    avg_po_cube_len: 38.540047,
+    mic_drop: success: 354, fail: 8687, success rate: 3.92%,
+    num_down: 9041,
+    num_down_sat: 13303,
+    ctp: success: 468, fail: 3356, success rate: 12.24%,
+    num_get_bad: 248,
+    overall_block_time: 212.700564ms,
+    block_get_bad_time: 3.512457ms,
+    block_get_predecessor_time: 61.55887ms,
+    block_blocked_time: 33.619343ms,
+    block_mic_time: 82.679728ms,
+    block_push_time: 5.608444ms,
+    overall_propagate_time: 79.931559ms,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

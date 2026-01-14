@@ -1,0 +1,36 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/qspiflash_dualflexpress_divthree-p132/Alice_merged.aag
+Found Lemma: 2
+Lemma: [-233, 291]
+Lemma: [3287]
+inductive invariant verified with 2 lemmas!
+[0, 0, 0, 4, 2]
+156 4 0 2 
+SolverStatistic {
+    num_solve: 29,
+    avg_decide_var: 0.515890,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.00s,
+    num_mic: 6,
+    avg_mic_cube_len: 2.000000,
+    avg_po_cube_len: 6.590909,
+    mic_drop: success: 4, fail: 8, success rate: 33.33%,
+    num_down: 12,
+    num_down_sat: 6,
+    ctp: success: 0, fail: 4, success rate: 0.00%,
+    num_get_bad: 9,
+    overall_block_time: 389.139µs,
+    block_get_bad_time: 100.841µs,
+    block_get_predecessor_time: 230.414µs,
+    block_blocked_time: 9.704µs,
+    block_mic_time: 61.301µs,
+    block_push_time: 141ns,
+    overall_propagate_time: 114.934µs,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

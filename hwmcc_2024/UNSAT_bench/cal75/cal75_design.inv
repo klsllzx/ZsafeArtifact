@@ -1,0 +1,58 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/cal75/Alice_merged.aag
+Found Lemma: 24
+Lemma: [432, 503, -544]
+Lemma: [-432, 503, 544]
+Lemma: [442, -457, 503]
+Lemma: [-442, 457, 503]
+Lemma: [443, -458, 503]
+Lemma: [-443, 458, 503]
+Lemma: [444, -459, 503]
+Lemma: [-444, 459, 503]
+Lemma: [445, -460, 503]
+Lemma: [-445, 460, 503]
+Lemma: [446, -461, 503]
+Lemma: [-446, 461, 503]
+Lemma: [487, -492, 503]
+Lemma: [-487, 492, 503]
+Lemma: [503, 539, -549]
+Lemma: [503, -539, 549]
+Lemma: [503, 540, -550]
+Lemma: [503, -540, 550]
+Lemma: [503, 541, -551]
+Lemma: [503, -541, 551]
+Lemma: [503, 542, -552]
+Lemma: [503, -542, 552]
+Lemma: [503, 543, -553]
+Lemma: [503, -543, 553]
+inductive invariant verified with 24 lemmas!
+[0, 0, 0, 0, 28]
+26 1 0 24 
+SolverStatistic {
+    num_solve: 235,
+    avg_decide_var: 0.238068,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.01s,
+    num_mic: 37,
+    avg_mic_cube_len: 3.864865,
+    avg_po_cube_len: 12.966102,
+    mic_drop: success: 28, fail: 109, success rate: 20.44%,
+    num_down: 137,
+    num_down_sat: 142,
+    ctp: success: 0, fail: 0, success rate: NaN%,
+    num_get_bad: 19,
+    overall_block_time: 3.136184ms,
+    block_get_bad_time: 948.253µs,
+    block_get_predecessor_time: 548.172µs,
+    block_blocked_time: 685.926µs,
+    block_mic_time: 755.217µs,
+    block_push_time: 119.066µs,
+    overall_propagate_time: 42.815µs,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

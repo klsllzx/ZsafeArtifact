@@ -1,0 +1,3 @@
+Found Lemma: 2
+Lemma 1: [879]
+Lemma 2: [3224]

@@ -1,0 +1,127 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/vgasim_imgfifo-p061/Alice_merged.aag
+Found Lemma: 93
+Lemma: [-381, -510, -651]
+Lemma: [555, -657]
+Lemma: [-555, 657]
+Lemma: [556, 657, 658]
+Lemma: [556, -657, -658]
+Lemma: [-556, 657, -658]
+Lemma: [-556, -657, 658]
+Lemma: [557, 658, 659]
+Lemma: [557, -658, -659]
+Lemma: [-557, 658, -659]
+Lemma: [-557, -658, 659]
+Lemma: [558, 659, 660]
+Lemma: [558, -659, -660]
+Lemma: [-558, 659, -660]
+Lemma: [-558, -659, 660]
+Lemma: [559, 660, 661]
+Lemma: [559, -660, -661]
+Lemma: [-559, 660, -661]
+Lemma: [-559, -660, 661]
+Lemma: [560, 661, 662]
+Lemma: [560, -661, -662]
+Lemma: [-560, 661, -662]
+Lemma: [-560, -661, 662]
+Lemma: [561, 662, 663]
+Lemma: [561, -662, -663]
+Lemma: [-561, 662, -663]
+Lemma: [-561, -662, 663]
+Lemma: [562, 663, 664]
+Lemma: [562, -663, -664]
+Lemma: [-562, 663, -664]
+Lemma: [-562, -663, 664]
+Lemma: [563, 664, 665]
+Lemma: [563, -664, -665]
+Lemma: [-563, 664, -665]
+Lemma: [-563, -664, 665]
+Lemma: [564, 665, 666]
+Lemma: [564, -665, -666]
+Lemma: [-564, 665, -666]
+Lemma: [-564, -665, 666]
+Lemma: [565, 666, 667]
+Lemma: [565, -666, -667]
+Lemma: [-565, 666, -667]
+Lemma: [-565, -666, 667]
+Lemma: [566, 667, 668]
+Lemma: [566, -667, -668]
+Lemma: [-566, 667, -668]
+Lemma: [-566, -667, 668]
+Lemma: [619, -690]
+Lemma: [-619, 690]
+Lemma: [620, 690, 691]
+Lemma: [620, -690, -691]
+Lemma: [-620, 690, -691]
+Lemma: [-620, -690, 691]
+Lemma: [621, 691, 692]
+Lemma: [621, -691, -692]
+Lemma: [-621, 691, -692]
+Lemma: [-621, -691, 692]
+Lemma: [622, 692, 693]
+Lemma: [622, -692, -693]
+Lemma: [-622, 692, -693]
+Lemma: [-622, -692, 693]
+Lemma: [623, 693, 694]
+Lemma: [623, -693, -694]
+Lemma: [-623, 693, -694]
+Lemma: [-623, -693, 694]
+Lemma: [624, 694, 695]
+Lemma: [624, -694, -695]
+Lemma: [-624, 694, -695]
+Lemma: [-624, -694, 695]
+Lemma: [625, 695, 696]
+Lemma: [625, -695, -696]
+Lemma: [-625, 695, -696]
+Lemma: [-625, -695, 696]
+Lemma: [626, 696, 697]
+Lemma: [626, -696, -697]
+Lemma: [-626, 696, -697]
+Lemma: [-626, -696, 697]
+Lemma: [627, 697, 698]
+Lemma: [627, -697, -698]
+Lemma: [-627, 697, -698]
+Lemma: [-627, -697, 698]
+Lemma: [628, 698, 699]
+Lemma: [628, -698, -699]
+Lemma: [-628, 698, -699]
+Lemma: [-628, -698, 699]
+Lemma: [629, 699, 700]
+Lemma: [629, -699, -700]
+Lemma: [-629, 699, -700]
+Lemma: [-629, -699, 700]
+Lemma: [630, 700, 701]
+Lemma: [630, -700, -701]
+Lemma: [-630, 700, -701]
+Lemma: [-630, -700, 701]
+inductive invariant verified with 93 lemmas!
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 93]
+564 1 1 4 5 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 3 0 93 
+SolverStatistic {
+    num_solve: 2475,
+    avg_decide_var: 0.106982,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.10s,
+    num_mic: 233,
+    avg_mic_cube_len: 2.227468,
+    avg_po_cube_len: 40.109589,
+    mic_drop: success: 15, fail: 504, success rate: 2.89%,
+    num_down: 519,
+    num_down_sat: 357,
+    ctp: success: 0, fail: 1616, success rate: 0.00%,
+    num_get_bad: 122,
+    overall_block_time: 31.85843ms,
+    block_get_bad_time: 11.631366ms,
+    block_get_predecessor_time: 7.655462ms,
+    block_blocked_time: 4.046585ms,
+    block_mic_time: 7.630622ms,
+    block_push_time: 6.772µs,
+    overall_propagate_time: 13.174534ms,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

@@ -1,0 +1,145 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/a16-p160/Alice_merged.aag
+Found Lemma: 111
+Lemma: [1158, 1748]
+Lemma: [1159, 1748]
+Lemma: [1162, 1748]
+Lemma: [1163, 1748]
+Lemma: [1165, 1748]
+Lemma: [1166, 1748]
+Lemma: [1167, 1748]
+Lemma: [1172, 1748]
+Lemma: [1174, 1748]
+Lemma: [1177, 1748]
+Lemma: [1178, 1748]
+Lemma: [1179, 1748]
+Lemma: [1181, 1748]
+Lemma: [1182, 1748]
+Lemma: [1183, 1748]
+Lemma: [1185, 1748]
+Lemma: [1192, -1223]
+Lemma: [1192, 1748]
+Lemma: [1193, -1223]
+Lemma: [1193, 1748]
+Lemma: [1194, -1223]
+Lemma: [1194, 1748]
+Lemma: [1195, -1223]
+Lemma: [1195, 1748]
+Lemma: [1196, -1223]
+Lemma: [1196, 1748]
+Lemma: [1197, -1223]
+Lemma: [1197, 1748]
+Lemma: [1198, -1223]
+Lemma: [1198, 1748]
+Lemma: [1199, -1223]
+Lemma: [1199, 1748]
+Lemma: [1200, -1223]
+Lemma: [1200, 1748]
+Lemma: [1201, -1223]
+Lemma: [1201, 1748]
+Lemma: [1202, -1223]
+Lemma: [1202, 1748]
+Lemma: [1203, -1223]
+Lemma: [1203, 1748]
+Lemma: [1204, -1223]
+Lemma: [1204, 1748]
+Lemma: [1205, -1223]
+Lemma: [1205, 1748]
+Lemma: [1206, -1223]
+Lemma: [1206, 1748]
+Lemma: [1207, -1223]
+Lemma: [1207, 1748]
+Lemma: [1208, -1223]
+Lemma: [1208, 1748]
+Lemma: [1209, -1223]
+Lemma: [1209, 1748]
+Lemma: [1210, -1223]
+Lemma: [1210, 1748]
+Lemma: [1211, -1223]
+Lemma: [1211, 1748]
+Lemma: [1212, -1223]
+Lemma: [1212, 1748]
+Lemma: [1213, -1223]
+Lemma: [1213, 1748]
+Lemma: [1214, -1223]
+Lemma: [1214, 1748]
+Lemma: [1215, -1223]
+Lemma: [1215, 1748]
+Lemma: [1216, -1223]
+Lemma: [1216, 1748]
+Lemma: [1217, -1223]
+Lemma: [1217, 1748]
+Lemma: [1218, -1223]
+Lemma: [1218, 1748]
+Lemma: [1219, -1223]
+Lemma: [1219, 1748]
+Lemma: [1220, -1223]
+Lemma: [1220, 1748]
+Lemma: [1221, -1223]
+Lemma: [1221, 1748]
+Lemma: [1222, -1223]
+Lemma: [1222, 1748]
+Lemma: [1223, 1748]
+Lemma: [-1223, 1786, -13503]
+Lemma: [1623]
+Lemma: [1624, 1748]
+Lemma: [1649, 1681]
+Lemma: [1649, 1748]
+Lemma: [1673, 1748]
+Lemma: [1674, 1748]
+Lemma: [1675, 1748]
+Lemma: [1676, 1748]
+Lemma: [1677, 1748]
+Lemma: [1678, 1748]
+Lemma: [1679, 1748]
+Lemma: [1680, 1748]
+Lemma: [1688, 1748]
+Lemma: [1689, 1748]
+Lemma: [1745]
+Lemma: [1748, 1786]
+Lemma: [1748, -2159]
+Lemma: [1748, 4321]
+Lemma: [1748, -10362]
+Lemma: [1748, 11928]
+Lemma: [1778]
+Lemma: [1779]
+Lemma: [1780]
+Lemma: [1890]
+Lemma: [2094, -2501]
+Lemma: [2204]
+Lemma: [2508]
+Lemma: [2554]
+Lemma: [2582]
+Lemma: [-4325]
+Lemma: [13500]
+inductive invariant verified with 111 lemmas!
+[0, 0, 0, 0, 65]
+437 12 0 111 0 
+SolverStatistic {
+    num_solve: 777,
+    avg_decide_var: 0.217024,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.04s,
+    num_mic: 136,
+    avg_mic_cube_len: 2.367647,
+    avg_po_cube_len: 118.234414,
+    mic_drop: success: 41, fail: 242, success rate: 14.49%,
+    num_down: 283,
+    num_down_sat: 178,
+    ctp: success: 0, fail: 165, success rate: 0.00%,
+    num_get_bad: 33,
+    overall_block_time: 16.871884ms,
+    block_get_bad_time: 105.802µs,
+    block_get_predecessor_time: 7.319549ms,
+    block_blocked_time: 4.819147ms,
+    block_mic_time: 5.155484ms,
+    block_push_time: 33.28µs,
+    overall_propagate_time: 2.448515ms,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

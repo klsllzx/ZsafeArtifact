@@ -1,0 +1,38 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/picorv32-check-p09/Alice_merged.aag
+Found Lemma: 4
+Lemma: [919, 920, 1730]
+Lemma: [1730, 2503]
+Lemma: [1730, 2506]
+Lemma: [21210]
+inductive invariant verified with 4 lemmas!
+[0, 0, 0, 0, 1, 4]
+1425 2 1 0 4 
+SolverStatistic {
+    num_solve: 46,
+    avg_decide_var: 0.044499,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.04s,
+    num_mic: 10,
+    avg_mic_cube_len: 1.700000,
+    avg_po_cube_len: 10.645161,
+    mic_drop: success: 1, fail: 16, success rate: 5.88%,
+    num_down: 17,
+    num_down_sat: 11,
+    ctp: success: 0, fail: 5, success rate: 0.00%,
+    num_get_bad: 5,
+    overall_block_time: 1.504725ms,
+    block_get_bad_time: 14.627µs,
+    block_get_predecessor_time: 433.773µs,
+    block_blocked_time: 667.609µs,
+    block_mic_time: 227.353µs,
+    block_push_time: 173ns,
+    overall_propagate_time: 329.899µs,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

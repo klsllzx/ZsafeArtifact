@@ -1,0 +1,103 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/qspiflash_qflexpress_divfive-p112/Alice_merged.aag
+Found Lemma: 69
+Lemma: [113, 546, -560]
+Lemma: [113, 546, -2583, 2587]
+Lemma: [113, 546, -2583, 2595]
+Lemma: [-113, 546, 560]
+Lemma: [-113, 546, 2583]
+Lemma: [114, 546, -561]
+Lemma: [114, 546, -2587, 2595]
+Lemma: [114, 546, -2587, -2808]
+Lemma: [-114, 546, 561]
+Lemma: [-114, 546, 2587]
+Lemma: [115, 546, -562]
+Lemma: [115, 546, 2587, -2591]
+Lemma: [115, 546, -2591, 2595]
+Lemma: [-115, 546, 562]
+Lemma: [-115, 546, 2591]
+Lemma: [116, 545, 563, -2595]
+Lemma: [116, 546, -563]
+Lemma: [116, 546, 2587, -2595]
+Lemma: [-116, 546, 563]
+Lemma: [-116, 546, 2595]
+Lemma: [-167, -230, 1424, 2595]
+Lemma: [-167, -299, -309, 518, -2877]
+Lemma: [194, -230, -596, -2877]
+Lemma: [194, -295, -596, -2877]
+Lemma: [194, 545]
+Lemma: [194, 546]
+Lemma: [210, -295]
+Lemma: [210, 518, -596]
+Lemma: [210, 518, 2877]
+Lemma: [212, -230, 2587]
+Lemma: [-212, 214, 596, -2808]
+Lemma: [-212, -230, 518, 596]
+Lemma: [-212, 342]
+Lemma: [214, 546, -2808]
+Lemma: [-230, 545]
+Lemma: [-230, 559]
+Lemma: [-230, 2587, 2808]
+Lemma: [-230, 2591, 2808]
+Lemma: [-230, 2595, 2808]
+Lemma: [-299, 518, 596]
+Lemma: [-299, 546]
+Lemma: [309, 545]
+Lemma: [309, 546]
+Lemma: [342, 546]
+Lemma: [342, -1424]
+Lemma: [342, 1876]
+Lemma: [-358, 546]
+Lemma: [359, 546]
+Lemma: [-360, 546]
+Lemma: [361, -596]
+Lemma: [-362, -596, 1876]
+Lemma: [518, 546]
+Lemma: [518, 596, 2877]
+Lemma: [518, 2587, 2808]
+Lemma: [518, 2595, 2877]
+Lemma: [545, -596]
+Lemma: [545, 1119]
+Lemma: [545, 2877]
+Lemma: [546, 556]
+Lemma: [546, 557]
+Lemma: [546, 559]
+Lemma: [546, 561, 2583, -2587]
+Lemma: [546, -596]
+Lemma: [546, 1095]
+Lemma: [546, 1424]
+Lemma: [546, 2877]
+Lemma: [-596, -1041]
+Lemma: [1173]
+Lemma: [2859]
+inductive invariant verified with 69 lemmas!
+[0, 0, 0, 0, 0, 0, 0, 20, 45]
+166 3 14 41 26 3 0 69 
+SolverStatistic {
+    num_solve: 1812,
+    avg_decide_var: 0.302223,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.04s,
+    num_mic: 218,
+    avg_mic_cube_len: 3.224771,
+    avg_po_cube_len: 17.790123,
+    mic_drop: success: 110, fail: 569, success rate: 16.20%,
+    num_down: 679,
+    num_down_sat: 792,
+    ctp: success: 0, fail: 168, success rate: 0.00%,
+    num_get_bad: 14,
+    overall_block_time: 31.869253ms,
+    block_get_bad_time: 101.646µs,
+    block_get_predecessor_time: 10.686616ms,
+    block_blocked_time: 2.442231ms,
+    block_mic_time: 29.181293ms,
+    block_push_time: 552.375µs,
+    overall_propagate_time: 5.084271ms,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

@@ -1,0 +1,11 @@
+reindex:  0 index:  14  clause:  -7 2  support:    pivot:   end:  0
+reindex:  1 index:  17  clause:  8 2  support:    pivot:   end:  0
+reindex:  2 index:  20  clause:  -8 9  support:    pivot:   end:  0
+reindex:  3 index:  21  clause:  7 -9  support:    pivot:   end:  0
+reindex:  4 index:  22  clause:  -2  support:    pivot:   end:  0
+reindex:  5 index:  24  clause:  8  support:  4 1  pivot:  -2 end:  0
+reindex:  6 index:  25  clause:  -7  support:  4 0  pivot:  -2 end:  0
+reindex:  7 index:  28  clause:  9  support:  2 5  pivot:  -8 end:  0
+reindex:  8 index:  29  clause:  7  support:  7 3  pivot:  9 end:  0
+reindex:  9 index:  29  clause:    support:  8 6  pivot:  7 end:  0
+DEGREE: 6

@@ -1,0 +1,39 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/gen53/Alice_merged.aag
+Found Lemma: 5
+Lemma: [1474, 4605, 5555]
+Lemma: [-1474, -4605, 5555]
+Lemma: [1475, 4619, 5555]
+Lemma: [-1475, -4619, 5555]
+Lemma: [5555, -6855]
+inductive invariant verified with 5 lemmas!
+[0, 0, 0, 0, 5]
+931 4 0 5 
+SolverStatistic {
+    num_solve: 49,
+    avg_decide_var: 0.209537,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.36s,
+    num_mic: 9,
+    avg_mic_cube_len: 2.444444,
+    avg_po_cube_len: 2.869565,
+    mic_drop: success: 2, fail: 20, success rate: 9.09%,
+    num_down: 22,
+    num_down_sat: 22,
+    ctp: success: 0, fail: 6, success rate: 0.00%,
+    num_get_bad: 8,
+    overall_block_time: 4.097604ms,
+    block_get_bad_time: 784.588µs,
+    block_get_predecessor_time: 824.288µs,
+    block_blocked_time: 749.76µs,
+    block_mic_time: 1.680743ms,
+    block_push_time: 215ns,
+    overall_propagate_time: 176.301752ms,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

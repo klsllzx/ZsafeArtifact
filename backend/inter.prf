@@ -1,0 +1,120 @@
+cls_index:  32 index:  0  clause:  12 -26  support:    pivot:   end:  0
+cls_index:  35 index:  1  clause:  10 -27  support:    pivot:   end:  0
+cls_index:  38 index:  2  clause:  -28 6  support:    pivot:   end:  0
+cls_index:  41 index:  3  clause:  8 -29  support:    pivot:   end:  0
+cls_index:  59 index:  4  clause:  -5 -35  support:    pivot:   end:  0
+cls_index:  63 index:  5  clause:  26 35 36  support:    pivot:   end:  0
+cls_index:  64 index:  6  clause:  -37 -36  support:    pivot:   end:  0
+cls_index:  65 index:  7  clause:  -37 4  support:    pivot:   end:  0
+cls_index:  71 index:  8  clause:  -39 5  support:    pivot:   end:  0
+cls_index:  73 index:  9  clause:  -40 39  support:    pivot:   end:  0
+cls_index:  74 index:  10  clause:  -40 37  support:    pivot:   end:  0
+cls_index:  76 index:  11  clause:  35 -41  support:    pivot:   end:  0
+cls_index:  77 index:  12  clause:  -4 -41  support:    pivot:   end:  0
+cls_index:  81 index:  13  clause:  41 42 27  support:    pivot:   end:  0
+cls_index:  82 index:  14  clause:  -43 -42  support:    pivot:   end:  0
+cls_index:  83 index:  15  clause:  3 -43  support:    pivot:   end:  0
+cls_index:  85 index:  16  clause:  43 -44  support:    pivot:   end:  0
+cls_index:  86 index:  17  clause:  -44 39  support:    pivot:   end:  0
+cls_index:  88 index:  18  clause:  43 -45  support:    pivot:   end:  0
+cls_index:  89 index:  19  clause:  -45 37  support:    pivot:   end:  0
+cls_index:  91 index:  20  clause:  41 -46  support:    pivot:   end:  0
+cls_index:  92 index:  21  clause:  -46 -3  support:    pivot:   end:  0
+cls_index:  96 index:  22  clause:  29 46 47  support:    pivot:   end:  0
+cls_index:  97 index:  23  clause:  -48 -47  support:    pivot:   end:  0
+cls_index:  98 index:  24  clause:  -48 2  support:    pivot:   end:  0
+cls_index:  100 index:  25  clause:  48 -49  support:    pivot:   end:  0
+cls_index:  101 index:  26  clause:  -49 39  support:    pivot:   end:  0
+cls_index:  103 index:  27  clause:  48 -50  support:    pivot:   end:  0
+cls_index:  104 index:  28  clause:  37 -50  support:    pivot:   end:  0
+cls_index:  106 index:  29  clause:  48 -51  support:    pivot:   end:  0
+cls_index:  107 index:  30  clause:  43 -51  support:    pivot:   end:  0
+cls_index:  109 index:  31  clause:  -52 46  support:    pivot:   end:  0
+cls_index:  110 index:  32  clause:  -52 -2  support:    pivot:   end:  0
+cls_index:  114 index:  33  clause:  28 52 53  support:    pivot:   end:  0
+cls_index:  115 index:  34  clause:  -54 -53  support:    pivot:   end:  0
+cls_index:  118 index:  35  clause:  -55 54  support:    pivot:   end:  0
+cls_index:  119 index:  36  clause:  -55 39  support:    pivot:   end:  0
+cls_index:  121 index:  37  clause:  -56 54  support:    pivot:   end:  0
+cls_index:  122 index:  38  clause:  -56 37  support:    pivot:   end:  0
+cls_index:  124 index:  39  clause:  54 -57  support:    pivot:   end:  0
+cls_index:  125 index:  40  clause:  43 -57  support:    pivot:   end:  0
+cls_index:  127 index:  41  clause:  -58 54  support:    pivot:   end:  0
+cls_index:  128 index:  42  clause:  48 -58  support:    pivot:   end:  0
+cls_index:  132 index:  43  clause:  57 58 59  support:    pivot:   end:  0
+cls_index:  135 index:  44  clause:  56 60 -59  support:    pivot:   end:  0
+cls_index:  138 index:  45  clause:  -60 61 55  support:    pivot:   end:  0
+cls_index:  141 index:  46  clause:  62 51 -61  support:    pivot:   end:  0
+cls_index:  144 index:  47  clause:  -62 50 63  support:    pivot:   end:  0
+cls_index:  147 index:  48  clause:  64 -63 49  support:    pivot:   end:  0
+cls_index:  150 index:  49  clause:  -64 65 45  support:    pivot:   end:  0
+cls_index:  153 index:  50  clause:  66 44 -65  support:    pivot:   end:  0
+cls_index:  156 index:  51  clause:  40 67 -66  support:    pivot:   end:  0
+cls_index:  157 index:  52  clause:  11 -68  support:    pivot:   end:  0
+cls_index:  160 index:  53  clause:  9 -69  support:    pivot:   end:  0
+cls_index:  164 index:  54  clause:  9 -70  support:    pivot:   end:  0
+cls_index:  166 index:  55  clause:  -71 7  support:    pivot:   end:  0
+cls_index:  170 index:  56  clause:  -72 7  support:    pivot:   end:  0
+cls_index:  172 index:  57  clause:  11 -73  support:    pivot:   end:  0
+cls_index:  176 index:  58  clause:  9 -74  support:    pivot:   end:  0
+cls_index:  179 index:  59  clause:  -75 7  support:    pivot:   end:  0
+cls_index:  181 index:  60  clause:  -76 7  support:    pivot:   end:  0
+cls_index:  184 index:  61  clause:  -77 13  support:    pivot:   end:  0
+cls_index:  198 index:  62  clause:  68 69 70 71 72 73 74 75 76 77 78 -67  support:    pivot:   end:  0
+cls_index:  199 index:  63  clause:  -78  support:    pivot:   end:  0
+cls_index:  200 index:  64  clause:  -6  support:    pivot:   end:  0
+cls_index:  201 index:  65  clause:  -7  support:    pivot:   end:  0
+cls_index:  202 index:  66  clause:  -8  support:    pivot:   end:  0
+cls_index:  203 index:  67  clause:  -9  support:    pivot:   end:  0
+cls_index:  204 index:  68  clause:  -10  support:    pivot:   end:  0
+cls_index:  205 index:  69  clause:  -11  support:    pivot:   end:  0
+cls_index:  206 index:  70  clause:  -12  support:    pivot:   end:  0
+cls_index:  207 index:  71  clause:  -13  support:    pivot:   end:  0
+cls_index:  210 index:  72  clause:  -28  support:  64 2  pivot:  -6 end:  0
+cls_index:  211 index:  73  clause:  -76  support:  65 60  pivot:  -7 end:  0
+cls_index:  212 index:  74  clause:  -75  support:  65 59  pivot:  -7 end:  0
+cls_index:  213 index:  75  clause:  -72  support:  65 56  pivot:  -7 end:  0
+cls_index:  214 index:  76  clause:  -71  support:  65 55  pivot:  -7 end:  0
+cls_index:  215 index:  77  clause:  -29  support:  66 3  pivot:  -8 end:  0
+cls_index:  216 index:  78  clause:  -74  support:  67 58  pivot:  -9 end:  0
+cls_index:  217 index:  79  clause:  -70  support:  67 54  pivot:  -9 end:  0
+cls_index:  218 index:  80  clause:  -69  support:  67 53  pivot:  -9 end:  0
+cls_index:  219 index:  81  clause:  -27  support:  68 1  pivot:  -10 end:  0
+cls_index:  220 index:  82  clause:  -73  support:  69 57  pivot:  -11 end:  0
+cls_index:  221 index:  83  clause:  -68  support:  69 52  pivot:  -11 end:  0
+cls_index:  222 index:  84  clause:  -26  support:  70 0  pivot:  -12 end:  0
+cls_index:  223 index:  85  clause:  -77  support:  71 61  pivot:  -13 end:  0
+cls_index:  235 index:  86  clause:  -67  support:  63 62 85 83 82 80 79 78 76 75 74 73  pivot:  -78 77 68 73 69 70 74 71 72 75 76 end:  0
+cls_index:  240 index:  87  clause:  -37  support:  51 50 49 48 47 46 45 44 43 42 40 37 36 34 33 31 30 27 26 23 22 20 18 17 14 13 12 9 8 7 4 5 6 86 84 81 77 72  pivot:  -66 -65 -64 -63 -62 -61 -60 -59 58 57 56 55 54 -53 52 51 50 49 48 -47 46 45 44 43 -42 41 40 39 -4 5 -35 36 67 26 27 29 28 end:  0
+cls_index:  241 index:  88  clause:  -56  support:  38 87  pivot:  37 end:  0
+cls_index:  242 index:  89  clause:  -50  support:  28 87  pivot:  37 end:  0
+cls_index:  243 index:  90  clause:  -45  support:  19 87  pivot:  37 end:  0
+cls_index:  244 index:  91  clause:  -40  support:  10 87  pivot:  37 end:  0
+cls_index:  245 index:  92  clause:  -66  support:  51 91 86  pivot:  40 67 end:  0
+cls_index:  246 index:  93  clause:  41  support:  50 49 48 47 46 45 44 43 42 40 35 34 33 31 30 25 23 22 20 16 14 13 92 90 89 88 81 77 72  pivot:  -65 -64 -63 -62 -61 -60 -59 58 57 55 54 -53 52 51 49 48 -47 46 44 43 -42 66 45 50 56 27 29 28 end:  0
+cls_index:  249 index:  94  clause:  35  support:  11 93  pivot:  -41 end:  0
+cls_index:  251 index:  95  clause:  -5  support:  4 94  pivot:  -35 end:  0
+cls_index:  252 index:  96  clause:  -39  support:  8 95  pivot:  5 end:  0
+cls_index:  254 index:  97  clause:  -55  support:  36 96  pivot:  39 end:  0
+cls_index:  255 index:  98  clause:  -49  support:  26 96  pivot:  39 end:  0
+cls_index:  256 index:  99  clause:  -44  support:  17 96  pivot:  39 end:  0
+cls_index:  257 index:  100  clause:  -65  support:  50 99 92  pivot:  44 66 end:  0
+cls_index:  258 index:  101  clause:  -64  support:  49 100 90  pivot:  65 45 end:  0
+cls_index:  259 index:  102  clause:  -63  support:  48 101 98  pivot:  64 49 end:  0
+cls_index:  260 index:  103  clause:  -62  support:  47 102 89  pivot:  63 50 end:  0
+cls_index:  261 index:  104  clause:  46  support:  46 45 44 43 42 39 34 33 31 29 23 22 103 97 88 77 72  pivot:  -61 -60 -59 58 57 54 -53 52 51 48 -47 62 55 56 29 28 end:  0
+cls_index:  263 index:  105  clause:  -3  support:  21 104  pivot:  -46 end:  0
+cls_index:  264 index:  106  clause:  -43  support:  15 105  pivot:  3 end:  0
+cls_index:  265 index:  107  clause:  -57  support:  40 106  pivot:  43 end:  0
+cls_index:  266 index:  108  clause:  -51  support:  30 106  pivot:  43 end:  0
+cls_index:  267 index:  109  clause:  -61  support:  46 108 103  pivot:  51 62 end:  0
+cls_index:  268 index:  110  clause:  -60  support:  45 109 97  pivot:  61 55 end:  0
+cls_index:  269 index:  111  clause:  -59  support:  44 110 88  pivot:  60 56 end:  0
+cls_index:  270 index:  112  clause:  58  support:  43 111 107  pivot:  59 57 end:  0
+cls_index:  271 index:  113  clause:  48  support:  42 112  pivot:  -58 end:  0
+cls_index:  272 index:  114  clause:  54  support:  41 112  pivot:  -58 end:  0
+cls_index:  273 index:  115  clause:  2  support:  24 113  pivot:  -48 end:  0
+cls_index:  275 index:  116  clause:  -53  support:  34 114  pivot:  -54 end:  0
+cls_index:  276 index:  117  clause:  -52  support:  32 115  pivot:  -2 end:  0
+cls_index:  277 index:  118  clause:  0  support:  33 117 116 72  pivot:  52 53 28 end:  0
+DEGREE: 12

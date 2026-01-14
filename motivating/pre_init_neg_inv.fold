@@ -1,0 +1,10 @@
+index:  14  clause:  -7 2  support:    pivot:   end:  0
+index:  17  clause:  8 2  support:    pivot:   end:  0
+index:  20  clause:  -8 9  support:    pivot:   end:  0
+index:  21  clause:  -9 7  support:    pivot:   end:  0
+index:  22  clause:  -2  support:    pivot:   end:  0
+index:  24  clause:  8  support:  22 17  pivot:  -2 end:  0
+index:  25  clause:  -7  support:  22 14  pivot:  -2 end:  0
+index:  28  clause:  9  support:  20 24  pivot:  -8 end:  0
+index:  29  clause:  0  support:  28 21 25  pivot:  9 7 end:  0
+DEGREE: 1

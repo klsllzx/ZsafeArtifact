@@ -1,0 +1,123 @@
+aag 1061 0 14 0 60 1 2
+8 108 8
+10 114 10
+12 120 12
+14 122 14
+16 138 16
+18 146 18
+24 200 0
+26 204 0
+28 208 0
+30 212 0
+32 216 0
+34 220 0
+56 1866 56
+88 1969 88
+2088
+88
+2123
+100 11 8
+102 100 13
+104 102 14
+106 105 7
+120 118 106
+122 106 15
+138 136 7
+144 142 105
+146 144 7
+190 188 30
+192 190 28
+194 192 26
+196 194 24
+198 195 25
+200 199 197
+202 193 27
+204 203 195
+206 191 29
+208 207 193
+210 189 31
+212 211 191
+216 215 189
+1958 22 20
+1960 1958 18
+1962 1961 17
+1964 1962 18
+1966 1965 104
+1968 1966 7
+1984 1982 37
+1986 1984 35
+1988 1986 33
+1990 1988 31
+1992 1990 29
+1994 1992 27
+1996 1994 25
+2012 2010 59
+2014 2012 57
+2016 2013 56
+2018 2017 2015
+2020 2011 58
+2022 2021 2013
+2026 2025 2011
+2070 2068 2030
+2072 2070 2026
+2074 2072 2022
+2076 2074 2018
+2078 2075 2019
+2080 2079 2077
+2082 2081 4
+2084 2080 5
+2086 2085 2083
+2088 2086 1997
+2108 2106 33
+2110 2108 31
+2112 2110 29
+2114 2112 27
+2116 2114 25
+2118 2116 6
+2120 2117 7
+2122 2121 2119
+clk
+in
+rst
+fair_instance.bit_counter[3]
+fair_instance.bit_counter[2]
+fair_instance.bit_counter[1]
+fair_instance.bit_counter[0]
+fair_instance.one_counter[3]
+fair_instance.one_counter[2]
+fair_instance.one_counter[1]
+fair_instance.one_counter[0]
+state_counter[15]
+state_counter[14]
+state_counter[13]
+state_counter[12]
+state_counter[11]
+state_counter[10]
+state_counter[9]
+state_counter[8]
+state_counter[7]
+state_counter[6]
+state_counter[5]
+state_counter[4]
+state_counter[3]
+state_counter[2]
+state_counter[1]
+state_counter[0]
+dut.offset[15]
+dut.offset[14]
+dut.offset[13]
+dut.offset[12]
+dut.offset[11]
+dut.offset[10]
+dut.offset[9]
+dut.offset[8]
+dut.offset[7]
+dut.offset[6]
+dut.offset[5]
+dut.offset[4]
+dut.offset[3]
+dut.offset[2]
+dut.offset[1]
+dut.offset[0]
+fair_instance.fair
+fair_instance.fair

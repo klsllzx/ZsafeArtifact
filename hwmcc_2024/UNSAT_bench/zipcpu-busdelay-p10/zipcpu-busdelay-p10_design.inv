@@ -1,0 +1,87 @@
+the model to be checked: /home/ubuntu/zkaig/hwmcc_2024/UNSAT_bench/zipcpu-busdelay-p10/Alice_merged.aag
+Found Lemma: 53
+Lemma: [-394, -420, 467, -1613]
+Lemma: [-394, -420, 468, -1613]
+Lemma: [-394, -420, 469, -1613]
+Lemma: [-394, -420, 470, -1613]
+Lemma: [397, -420]
+Lemma: [397, 468, -469, -695, 768, 788, -792]
+Lemma: [397, -468, 581, 582, -778, 3127]
+Lemma: [397, 470, 473, -695, -768, -778, 805, 828]
+Lemma: [397, 470, 582, -695]
+Lemma: [397, 470, 583, 768, 3127]
+Lemma: [397, 470, -695, 768, 792]
+Lemma: [397, -470, -582, -695, -778]
+Lemma: [397, -470, -582, -695, 792]
+Lemma: [397, -470, -582, -695, -3701]
+Lemma: [397, -470, -695, 768, 3127, -3701]
+Lemma: [-397, 420, 470, -582, 792]
+Lemma: [-397, 420, 470, -582, -3701]
+Lemma: [-397, 420, -470, 582]
+Lemma: [-397, 420, -470, 768, 792]
+Lemma: [-397, 469, 470, -581, -778, 3127]
+Lemma: [-397, -469, -470, -768, -778, 3127]
+Lemma: [-397, 470, 768, 3127, -3701]
+Lemma: [-397, -470, -581, -768, 3127]
+Lemma: [-397, -470, 582, 3127]
+Lemma: [-397, 583, -1613, -3701]
+Lemma: [-397, 695]
+Lemma: [420, 469, 470, -581, -695, -3701]
+Lemma: [420, 469, 470, -695, 768, -788, -3701]
+Lemma: [420, 469, -695, 768, -788, -792, -3701]
+Lemma: [420, -1607, -3127]
+Lemma: [420, -1607, -3701]
+Lemma: [467, 768, 772, 778, 3127, -3701]
+Lemma: [-467, 772, -778, 3127]
+Lemma: [468, 470, 582, -695, -778, 3127]
+Lemma: [468, 768, 778, 3127, -3701]
+Lemma: [-468, 469, -768, -778, -805]
+Lemma: [-468, -470, 695, -778, 3127]
+Lemma: [-468, -581, -768, 778, 3127]
+Lemma: [-468, -582, 695, -778, 792, -801, 805, -3693, -3695]
+Lemma: [-468, -582, 695, -778, 3127]
+Lemma: [-468, 768, -778, 3127]
+Lemma: [469, -695, 768, 3127, -3701]
+Lemma: [469, 768, -788, -792, 3544]
+Lemma: [470, -582, 695]
+Lemma: [470, 695, 768, -792]
+Lemma: [470, 695, 768, 3127]
+Lemma: [-470, 582, 695]
+Lemma: [-470, 695, 768, 792]
+Lemma: [473, 582, -768, 772, -805, 828, -3292, -3693]
+Lemma: [473, -582, 583, -778, -788, -792, -805, 828]
+Lemma: [1574, -1607]
+Lemma: [-1607, 3127, -3701]
+Lemma: [3681]
+inductive invariant verified with 53 lemmas!
+[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 48]
+141 3 13 15 16 14 17 13 5 4 0 53 
+SolverStatistic {
+    num_solve: 2586,
+    avg_decide_var: 0.180117,
+    num_simplify_subsume: 0,
+    num_simplify_self_subsume: 0,
+}
+Statistic {
+    case: Alice_merged.aag,
+    time: 0.06s,
+    num_mic: 216,
+    avg_mic_cube_len: 5.324074,
+    avg_po_cube_len: 46.285081,
+    mic_drop: success: 198, fail: 920, success rate: 17.71%,
+    num_down: 1118,
+    num_down_sat: 1416,
+    ctp: success: 0, fail: 256, success rate: 0.00%,
+    num_get_bad: 12,
+    overall_block_time: 37.579228ms,
+    block_get_bad_time: 12.609µs,
+    block_get_predecessor_time: 7.393404ms,
+    block_blocked_time: 8.493011ms,
+    block_mic_time: 20.112037ms,
+    block_push_time: 168.239µs,
+    overall_propagate_time: 12.719736ms,
+    xor_gen: success: 0, fail: 0, success rate: NaN%,
+    num_auxiliary_var: 0,
+    test: success: 0, fail: 0, success rate: NaN%,
+}
+result: safe

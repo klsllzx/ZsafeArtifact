@@ -1,0 +1,11 @@
+/build
+**/.vscode
+**/.idea
+**/.venv
+**/__pycache__
+**/*.pyc
+**/*.pyo
+/.DS_Store
+/backend/picosat-965
+/backend/picosat-965.tar.gz
+/venv/
