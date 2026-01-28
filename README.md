@@ -1,6 +1,6 @@
-# CCS 2026 Artifact Evaluation
+# Zsafe Artifact Evaluation
 
-This document provides complete instructions for building and evaluating the CCS 2026 artifact.
+This document provides complete instructions for building and evaluating the Zsafe artifact.
 
 ---
 
