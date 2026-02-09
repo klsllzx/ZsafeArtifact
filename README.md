@@ -30,7 +30,7 @@ This document provides complete instructions for building and evaluating the Zsa
 
   From the project root directory:
   ```bash
-  cd CCS2026ArtifactEvaluation/
+  cd ZsafeArtifact/
   ```
 
   Build PicoSAT:
