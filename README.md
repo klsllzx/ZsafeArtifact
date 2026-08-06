@@ -2,7 +2,115 @@
 
 This document provides complete instructions for building and evaluating the Zsafe artifact.
 
+There are two ways to evaluate the artifact:
+
+- **[Quick Start with Docker](#quick-start-with-docker)** — a prebuilt image with all
+  dependencies and binaries already compiled. Recommended for artifact evaluation.
+- **[Build from Source](#build-from-source)** — build everything from scratch on a
+  local Ubuntu 22.04 machine.
+
 ---
+
+## Quick Start with Docker
+
+The prebuilt image ships with EMP-ZK, PicoSAT, BooleForce, and the main
+`aag_parser` binary already compiled, plus the full `hwmcc_2024` benchmark set.
+No build step is required.
+
+- **Download the Image**
+
+  The image tarball (~967 MB) is published as a GitHub Release asset, not stored
+  in this repository:
+
+  https://github.com/klsllzx/ZsafeArtifact/releases/latest
+
+  ```bash
+  curl -L -o zsafe-snapshot.tar.gz \
+    https://github.com/klsllzx/ZsafeArtifact/releases/latest/download/zsafe-snapshot.tar.gz
+  ```
+
+- **Load the Image**
+
+  ```bash
+  docker load < zsafe-snapshot.tar.gz
+  ```
+
+  This creates the image `zsafe-snapshot:public`.
+
+- **Start a Container**
+
+  ```bash
+  docker run -it --name zsafe zsafe-snapshot:public
+  ```
+
+  The working directory is already set to `/home/ZsafeArtifact`.
+
+  To resume a stopped container later:
+  ```bash
+  docker start -ai zsafe
+  ```
+
+- **Initialize the Runtime (required once per container)**
+
+  ```bash
+  ldconfig        # refresh the EMP shared library cache
+  mkdir -p data   # EMP-OT stores pre-OT data here; it is not created automatically
+  ```
+
+  ⚠️ Without `data/`, the protocol fails at the final step with
+  `create a directory to store pre-OT data`.
+
+- **Run the Demo**
+
+  Both parties must run concurrently. Inside a single container, background the
+  first party:
+  ```bash
+  ./demo_1.sh &   # Designer  (party 1)
+  ./demo_2.sh     # Verifier  (party 2)
+  ```
+
+  Expected output (roughly one minute):
+  ```
+  ------validation------
+  check_zero succeed!!!
+  communication:5575649
+  ----end----
+  ```
+
+  `check_zero succeed!!!` indicates the zero-knowledge proof verified
+  successfully.
+
+- **Run a Single Benchmark**
+
+  ```bash
+  D=hwmcc_2024/UNSAT_bench/cal178
+  build/aag_parser 1 8887 127.0.0.1 $D/cal178_design.aag $D/cal178_property.aag &
+  build/aag_parser 2 8887 127.0.0.1 $D/cal178_design.aag $D/cal178_property.aag
+  ```
+
+- **Run All Experiments**
+
+  ```bash
+  ./run_all.sh
+  ```
+
+  See the **Run All Experiments** section below for resource requirements.
+
+- **Plotting Inside the Container**
+
+  The Python plotting dependencies are **not** preinstalled in the image, so this
+  step requires network access. Follow the **Plot Experimental Results** section
+  below.
+
+  To copy results out to the host instead:
+  ```bash
+  docker cp zsafe:/home/ZsafeArtifact/party1.log .
+  docker cp zsafe:/home/ZsafeArtifact/party2.log .
+  ```
+
+---
+
+## Build from Source
 
 - **System Dependencies**
 
@@ -66,6 +174,12 @@ This document provides complete instructions for building and evaluating the Zsa
   ```
 
 - **Demo Execution**
+
+  Create the directory EMP-OT uses for pre-OT data (it is not created
+  automatically):
+  ```bash
+  mkdir -p data
+  ```
 
   Open two terminals:
 

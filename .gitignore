@@ -9,3 +9,6 @@
 /backend/picosat-965
 /backend/picosat-965.tar.gz
 /venv/
+# Docker image tarballs are distributed via GitHub Releases, not git
+/zsafe-snapshot.tar.gz
+/*.tar.gz
